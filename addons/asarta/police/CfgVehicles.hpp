@@ -1,4 +1,17 @@
 class CfgVehicles {
+    @Vehicles({
+        "faction": "t4_opfor",
+        "side": "OPFOR",
+        "camo": "Police",
+        "vehicles": [
+            {"class": "Offroad_Lights", "name": "Offroad_Police", "editorSubcategory": "QGCLASS(police_cars)"},
+            {"class": "Offroad_Covered_Lights", "name": "Offroad_Covered_Police", "editorSubcategory": "QGCLASS(police_cars)"},
+            {"class": "Offroad_Comms", "name": "Offroad_Comms_Police", "editorSubcategory": "QGCLASS(police_cars)"},
+            {"class": "Van_Transport_Lights", "name": "Van_Transport_Police", "editorSubcategory": "QGCLASS(police_cars)"},
+            {"class": "Van_Cargo_Lights", "name": "Van_Cargo_Police", "editorSubcategory": "QGCLASS(police_cars)"},
+        ],
+    });
+
     #include "CfgVehicles_Uniform.hpp"
     class PCLASS(Base);
     class CLASS(Base): PCLASS(Base) {
