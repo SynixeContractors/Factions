@@ -1,36 +1,74 @@
 class CfgVehicles {
-    #define TEMPLATE_FACTION QPCLASS(t3_opfor)
-    #define TEMPLATE_SIDE 0
-    #include "../../../templates/statics/XM3XX.hpp"
-    #define TEMPLATE_CAMO WoodlandHex
-    #include "../../../templates/tanks/T100.hpp"
-    #include "../../../templates/apc/Otokar.hpp"
-    #include "../../../templates/apc/BM2_AA.hpp"
-    #include "../../../templates/apc/BTR.hpp"
-    #include "../../../templates/apc/BTR_SPG.hpp"
-    #include "../../../templates/apc/BTR_IFV.hpp"
-    #include "../../../templates/cars/Karatel.hpp"
-    #include "../../../templates/cars/LUT_AA.hpp"
-    #include "../../../templates/cars/LUT_Ammo.hpp"
-    #include "../../../templates/cars/LUT_Cargo.hpp"
-    #include "../../../templates/cars/LUT_Fuel.hpp"
-    #include "../../../templates/cars/LUT_Medical.hpp"
-    #include "../../../templates/cars/LUT_MRL.hpp"
-    #include "../../../templates/cars/LUT_Repair.hpp"
-    #include "../../../templates/cars/LUT_Transport.hpp"
-    #include "../../../templates/helicopters/Mi35.hpp"
-    #include "../../../templates/helicopters/Orca_Civilian.hpp"
-    #include "../../../templates/helicopters/Orca_Military.hpp"
-    #include "../../../templates/planes/Yak130.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO Green
-    #include "../../../templates/helicopters/MD500_Military.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO CamoGreyHex
-    #include "../../../templates/planes/SU75.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO GreenHex
-    #include "../../../templates/statics/Mk6.hpp"
+    @Vehicles({
+        "faction": "t3_opfor",
+        "side": "OPFOR",
+        "vehicles": [
+            "XM_GMG_High",
+            "XM_GMG_Low",
+            "XM_HMG_High",
+            "XM_HMG_Low",
+        ],
+    });
+    @Vehicles({
+        "faction": "t3_opfor",
+        "side": "OPFOR",
+        "camo": "WoodlandHex",
+        "vehicles": [
+            "T100",
+            "Otokar",
+            "Otokar_HMG",
+            "Otokar_RCWS",
+            "BM2_AA",
+            "BTR",
+            "BTR_SPG",
+            "BTR_IFV",
+            "Karatel",
+            "Karatel_HMG",
+            "Karatel_GMG",
+            "LUT_AA",
+            "LUT_Ammo",
+            "LUT_Cargo",
+            "LUT_Flatbed",
+            "LUT_Fuel",
+            "LUT_Medical",
+            "LUT_MRL",
+            "LUT_Repair",
+            "LUT_Transport",
+            "LUT_TransportCovered",
+            "Mi35",
+            "Orca",
+            "OrcaAR",
+            "OrcaR",
+            "OrcaArmed",
+            "Yak130",
+        ],
+    });
+    @Vehicles({
+        "faction": "t3_opfor",
+        "side": "OPFOR",
+        "camo": "Green",
+        "vehicles": [
+            "MD500E",
+            "MD500E_Armed",
+        ],
+    });
+    @Vehicles({
+        "faction": "t3_opfor",
+        "side": "OPFOR",
+        "camo": "CamoGreyHex",
+        "vehicles": [
+            "SU75",
+            "SU75_Stealth",
+        ],
+    });
+    @Vehicles({
+        "faction": "t3_opfor",
+        "side": "OPFOR",
+        "camo": "GreenHex",
+        "vehicles": [
+            "Mk6Mortar",
+        ],
+    });
 
     class PCLASS(Base);
     class CLASS(Base): PCLASS(Base) {
