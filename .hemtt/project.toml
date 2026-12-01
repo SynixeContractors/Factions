@@ -1,6 +1,7 @@
 name = "Synixe Factions"
 prefix = "synixe_factions"
 mainprefix = "s"
+author = "Synixe Contractors"
 
 lints.config.cfgpatches_duplicate_class = false
 
@@ -47,13 +48,12 @@ workshop = [
     "synixe:@al_salman",
     "synixe:@aliabad_region",
     "synixe:@anizay",
-    "synixe:@anizay",
     "synixe:@archipelago",
     "synixe:@cup_terrains_core",
     "synixe:@cup_terrains_maps",
     "synixe:@dariyah",
     "synixe:@drakovac",
-    "synixe:@drakovac",
+    "synixe:@global_ops_terrains",
     "synixe:@garmanda",
     "synixe:@gunkizli",
     "synixe:@hellanmaa",
