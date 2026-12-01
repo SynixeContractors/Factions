@@ -1,5 +1,5 @@
 class CLASS2(SIDE,Tropic): CLASS2(Base,NATION) {
-    side = TEMPLATE_SIDE;
+    side = SIDE_NUMBER;
     editorSubcategory = QCLASS2(NATION,Looters_Tropic);
     faction = FACTION;
 
@@ -22,15 +22,15 @@ class CLASS2(SIDE,Tropic): CLASS2(Base,NATION) {
             "U_C_Mechanic_01_F": 1,
             "Opf_U_I_I_Uniform_01_tshirt_black_F": 1,
         },
+        "packs": [
+            "t4_standard",
+        ],
     });
 
     @Vests({
         "variants": {
             "": 1,
         },
-        "packs": [
-            "t4_standard",
-        ],
     });
 
     @Headgear({
@@ -61,17 +61,17 @@ class CLASS2(SIDE,Tropic): CLASS2(Base,NATION) {
 class CLASS2(SIDE,Tropic_Looter): CLASS2(SIDE,Tropic) {
     @Role(Rifleman);
 
-    #include "weapons/primary.hpp"
+    #include "weapons\primary.hpp"
 };
 
 class CLASS2(SIDE,Tropic_LooterPistol): CLASS2(SIDE,Tropic) {
     @Role(Pistol);
 
-    #include "weapons/secondary.hpp"
+    #include "weapons\secondary.hpp"
 };
 
 class CLASS2(SIDE,Tropic_Hunter): CLASS2(SIDE,Tropic) {
     @Role(Marksman);
 
-    #include "weapons/hunter.hpp"
+    #include "weapons\hunter.hpp"
 };

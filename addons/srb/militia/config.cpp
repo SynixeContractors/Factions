@@ -14,4 +14,14 @@ class CfgPatches {
     };
 };
 
-#include "CfgVehicles.hpp"
+class CfgVehicles {
+    @ForSides(OPFOR,INDEP)
+    #define SIDE $UPPER
+    #define SIDE_NUMBER $SIDE
+    #define SIDE_FACTION t4_$LOWER
+    #include "CfgVehicles.hpp"
+    #undef SIDE
+    #undef SIDE_NUMBER
+    #undef SIDE_FACTION
+    @EndForSides
+};

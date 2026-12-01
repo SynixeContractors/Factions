@@ -1,40 +1,49 @@
 class CfgVehicles {
-    #define TEMPLATE_FACTION QPCLASS(t3_indep)
-    #define TEMPLATE_SIDE 2
-    #include "../../../templates/statics/M2.hpp"
-    #define TEMPLATE_CAMO ardistan
-    #include "../../../templates/apc/BTR.hpp"
-    #include "../../../templates/apc/BTR_IFV.hpp"
-    #include "../../../templates/apc/BTR_SPG.hpp"
-    #include "../../../templates/apc/BM2K.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO Ardistan
-    #include "../../../templates/helicopters/Mi35.hpp"
-    #include "../../../templates/helicopters/Orca_Military.hpp"
-    #include "../../../templates/helicopters/Orca_Civilian.hpp"
-    #include "../../../templates/cars/LUT_AA.hpp"
-    #include "../../../templates/cars/LUT_Ammo.hpp"
-    #include "../../../templates/cars/LUT_Cargo.hpp"
-    #include "../../../templates/cars/LUT_Medical.hpp"
-    #include "../../../templates/cars/LUT_MRL.hpp"
-    #include "../../../templates/cars/LUT_Repair.hpp"
-    #include "../../../templates/cars/LUT_Transport.hpp"
-    #include "../../../templates/planes/Yak130.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO Ardistan_green
-    #include "../../../templates/tanks/T100.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO Green_green
-    #include "../../../templates/tanks/T100_SPG.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO Green
-    #include "../../../templates/apc/BM2_AA.hpp"
+    @Vehicles({
+        "faction": "t3_indep",
+        "side": "INDEP",
+        "camo": "ardistan",
+        "vehicles": [
+            "M2_High",
+            "M2_Low",
+            "BTR",
+            "BTR_IFV",
+            "BTR_SPG",
+            "BM2_IFV2",
+            "BM2_AA"
+        ],
+    });
+
+    @Vehicles({
+        "faction": "t3_indep",
+        "side": "INDEP",
+        "camo": "Ardistan",
+        "vehicles": [
+            "Mi35",
+            "OrcaAR",
+            "OrcaR",
+            "OrcaArmed",
+            "Orca",
+            "LUT_AA",
+            "LUT_Ammo",
+            "LUT_Cargo",
+            "LUT_Flatbed",
+            "LUT_Medical",
+            "LUT_MRL",
+            "LUT_Repair",
+            "LUT_Transport",
+            "LUT_TransportCovered",
+            "Yak130",
+            {"class": "T100", "camo": "Ardistan_green"},
+            {"class": "T100_SPG", "camo": "Ardistan_green"},
+        ],
+    });
 
     class PCLASS(Base);
     class CLASS(Base): PCLASS(Base) {
         displayName = "Viatka Base Army Combat";
         editorSubcategory = QGCLASS(army_combat);
-        
+
         @Uniforms({
             "variants": {
                 "Atlas_U_I_Afghanka_01_ardi_full_F": 1,
@@ -174,7 +183,7 @@ class CfgVehicles {
                 "acc_pointer_IR": 1,
             },
         });
-        
+
         @Secondary({
             "weapons": {
                 "hgun_G17_black_F": {
@@ -214,7 +223,7 @@ class CfgVehicles {
                 },
             },
         });
-        
+
     };
 
     class CLASS(Machinegunner): CLASS(Autorifleman) {
@@ -309,7 +318,7 @@ class CfgVehicles {
         @Launchers({
             "weapons": {
                 "launch_NLAW_F": {
-                    "loadedPrimary": 
+                    "loadedPrimary":
                         "NLAW_F",
                 },
             },
@@ -343,7 +352,7 @@ class CfgVehicles {
         @Launchers({
             "weapons": {
                 "launch_O_Vorona_green_F": {
-                    "magazinesBackpack": { 
+                    "magazinesBackpack": {
                         "Vorona_HEAT": 2,
                     },
                 },
@@ -422,7 +431,7 @@ class CfgVehicles {
             "weapons": {
                 "JCA_smg_MP5_FL_black_F": {
                     "magazinesVest": {
-                        "JCA_30Rnd_9x21_MP5_Mag": 4,
+                        "JCA_30Rnd_9x19_MP5_Mag": 4,
                     }
                 },
             },

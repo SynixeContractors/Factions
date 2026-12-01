@@ -1,11 +1,38 @@
 class CfgVehicles {
-    #include "CfgVehicles_Cars.hpp"
+    @Vehicles({
+        "faction": "t4_indep",
+        "side": "INDEP",
+        "camo": [
+            "Guerilla_01",
+            "Guerilla_02",
+            "Guerilla_03",
+            "Guerilla_04",
+            "Guerilla_05",
+            "Guerilla_06",
+            "Guerilla_07",
+            "Guerilla_08",
+            "Guerilla_09",
+            "Guerilla_10",
+            "Guerilla_11",
+            "Guerilla_12",
+        ],
+        "vehicles": [
+            "Offroad",
+            "Offroad_AA",
+            "Offroad_AT",
+            "Offroad_Armored",
+            "Offroad_Armored_AT",
+            "Offroad_Armored_HMG",
+            "Offroad_HMG",
+            "Offroad_Covered",
+        ],
+    });
 
     class PCLASS(Base);
     class CLASS(Base): PCLASS(Base) {
         displayName = "Takistan Militia";
         editorSubcategory = QGCLASS(militia);
-        
+
         @Uniforms({
             "variants": {
                 "U_BG_Guerrilla_6_1": 1,
@@ -357,11 +384,8 @@ class CfgVehicles {
                 "Aegis_optic_1p87_snd": 1,
                 "Aegis_optic_1p87": 1,
             },
-            "bipods": {
-                "bipod_01_F_blk": 1,
-            },
         });
-        
+
         @Backpacks({
             "variants": {
                 "B_AssaultPack_blk": 1,

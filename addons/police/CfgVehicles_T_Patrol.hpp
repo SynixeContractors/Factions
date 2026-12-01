@@ -2,7 +2,7 @@
 
 class CLASS2(SIDE,Policeman): CLASS2(Base,NATION) {
     @Role(Worker);
-    side = TEMPLATE_SIDE;
+    side = SIDE_NUMBER;
     editorSubcategory = QCLASS2(NATION,Patrol);
     faction = FACTION;
 
@@ -12,7 +12,8 @@ class CLASS2(SIDE,Policeman): CLASS2(Base,NATION) {
             "U_B_GEN_Commander_F": 0.2,
         },
         "packs": [
-            "rifleman_medical"
+            "rifleman_medical",
+            "police_standard"
         ],
     });
     @Secondary({
@@ -23,8 +24,14 @@ class CLASS2(SIDE,Policeman): CLASS2(Base,NATION) {
                 },
             },
         },
+        "pointers": {
+            "acc_flashlight_pistol": 1,
+        },
     });
     @Primary({
+        "pointers": {
+            "acc_flashlight": 1,
+        },
         "optics": {
             "": 4,
             "optic_r1_high_lxWS": 1,
@@ -60,13 +67,13 @@ class CLASS2(SIDE,PolicemanPistol): CLASS2(SIDE,Policeman) {
 };
 class CLASS2(SIDE,PolicemanSMG): CLASS2(SIDE,PolicemanPistol) {
     @Role(SMG);
-    #include "weapons/smg.hpp"
+    #include "weapons\smg.hpp"
 };
 class CLASS2(SIDE,PolicemanRifle):CLASS2(SIDE,PolicemanPistol) {
     @Role(Rifleman);
-    #include "weapons/rifle.hpp"
+    #include "weapons\rifle.hpp"
 };
 class CLASS2(SIDE,PolicemanBreacher): CLASS2(SIDE,PolicemanPistol) {
     @Role(Breacher);
-    #include "weapons/shotgun.hpp"
+    #include "weapons\shotgun.hpp"
 };

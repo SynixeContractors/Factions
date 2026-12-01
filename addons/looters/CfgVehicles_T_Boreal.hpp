@@ -1,5 +1,5 @@
 class CLASS2(SIDE,Boreal): CLASS2(Base,NATION) {
-    side = TEMPLATE_SIDE;
+    side = SIDE_NUMBER;
     editorSubcategory = QCLASS2(NATION,Looters_Boreal);
     faction = FACTION;
 
@@ -24,15 +24,15 @@ class CLASS2(SIDE,Boreal): CLASS2(Base,NATION) {
             "U_I_L_Uniform_01_tshirt_skull_F": 1,
             "U_I_L_Uniform_01_tshirt_sport_F": 1,
         },
+        "packs": [
+            "t4_standard",
+        ],
     });
 
     @Vests({
         "variants": {
             "": 1,
         },
-        "packs": [
-            "t4_standard",
-        ],
     });
 
     @Headgear({
@@ -64,17 +64,17 @@ class CLASS2(SIDE,Boreal): CLASS2(Base,NATION) {
 class CLASS2(SIDE,Boreal_Looter): CLASS2(SIDE,Boreal) {
     @Role(Rifleman);
 
-    #include "weapons/primary.hpp"
+    #include "weapons\primary.hpp"
 };
 
 class CLASS2(SIDE,Boreal_LooterPistol): CLASS2(SIDE,Boreal) {
     @Role(Pistol);
 
-    #include "weapons/secondary.hpp"
+    #include "weapons\secondary.hpp"
 };
 
 class CLASS2(SIDE,Boreal_Hunter): CLASS2(SIDE,Boreal) {
     @Role(Marksman);
 
-    #include "weapons/hunter.hpp"
+    #include "weapons\hunter.hpp"
 };

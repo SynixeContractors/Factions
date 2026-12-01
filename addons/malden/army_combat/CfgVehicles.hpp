@@ -1,34 +1,64 @@
 class CfgVehicles {
-    #define TEMPLATE_FACTION QPCLASS(t3_indep)
-    #define TEMPLATE_SIDE 2
-    #include "../../../templates/statics/M2.hpp"
+    @Vehicles({
+        "faction": "t3_indep",
+        "side": "INDEP",
+        "camo": "Hex",
+        "vehicles": [
+            "M2_High",
+            "M2_Low",
+            "Karatel",
+            "Karatel_HMG",
+            "Karatel_GMG",
+            "Yak130",
+        ],
+    });
 
-    #define TEMPLATE_CAMO Hex
-    #include "../../../templates/cars/Karatel.hpp"
-    #include "../../../templates/planes/Yak130.hpp"
+    @Vehicles({
+        "faction": "t3_indep",
+        "side": "INDEP",
+        "camo": "Green",
+        "vehicles": [
+            "Ram",
+            "Ram_Covered",
+            "Ram_Comms",
+            "Ram_Fuel",
+            "Ram_AA",
+            "Ram_RCWS",
+            "Ram_M134",
+            "Ram_MRL",
+            "Ram_AT",
+            "Ram_HMG",
+            "Ram_MMG",
+            "Ram_Rocket",
+            "OrcaAR",
+            "OrcaR",
+            "OrcaArmed",
+        ],
+    });
 
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO Green
-    #include "../../../templates/cars/Ram_Civilian.hpp"
-    #include "../../../templates/cars/Ram_Advanced.hpp"
-    #include "../../../templates/cars/Ram_Armed.hpp"
-    #include "../../../templates/cars/Ram_Rocket.hpp"
-    #include "../../../templates/helicopters/Orca_Military.hpp"
-
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO AAF_Olive
-    #include "../../../templates/helicopters/Puma_Military.hpp"
+    @Vehicles({
+        "faction": "t3_indep",
+        "side": "INDEP",
+        "camo": "AAF_Olive",
+        "vehicles": [
+            "PumaM",
+            "PumaT",
+            "Cougar",
+            "Cougar_Armed",
+            "Cougar_Pylon",
+        ],
+    });
 
     class PCLASS(Base);
     class CLASS(Base): PCLASS(Base) {
         displayName = "Army Combat";
         editorSubcategory = QGCLASS(army_combat);
 
-        #include "../wear/Uniform.hpp"
-        #include "../wear/Helmet.hpp"
-        #include "../weapons/Attachments_army.hpp"
-        #include "../wear/Vest_rifleman.hpp"
-        #include "../weapons/Rifleman.hpp"
+        #include "..\wear\Uniform.hpp"
+        #include "..\wear\Helmet.hpp"
+        #include "..\weapons\Attachments_army.hpp"
+        #include "..\wear\Vest_rifleman.hpp"
+        #include "..\weapons\Rifleman.hpp"
         @Assigned(Military);
     };
     class CLASS(Rifleman): CLASS(Base) {
@@ -36,68 +66,68 @@ class CfgVehicles {
     };
     class CLASS(TeamLeader): CLASS(Base) {
         @Role(TeamLeader);
-        #include "../weapons/Gl.hpp"
-        #include "../weapons/Pistol.hpp"
-        #include "../wear/Vest_grenadier.hpp"
+        #include "..\weapons\Gl.hpp"
+        #include "..\weapons\Pistol.hpp"
+        #include "..\wear\Vest_grenadier.hpp"
     };
     class CLASS(SquadLeader): CLASS(Base) {
         @Role(SquadLeader);
-        #include "../weapons/Pistol.hpp"
-        #include "../wear/Vest_teamleader.hpp"
+        #include "..\weapons\Pistol.hpp"
+        #include "..\wear\Vest_teamleader.hpp"
     };
     class CLASS(Marksman): CLASS(Base) {
         @Role(Marksman);
-        #include "../weapons/Marksman.hpp"
-        #include "../wear/Vest_marksman.hpp"
+        #include "..\weapons\Marksman.hpp"
+        #include "..\wear\Vest_marksman.hpp"
     };
     class CLASS(Autorifleman): CLASS(Base) {
         @Role(Autorifleman);
-        #include "../weapons/Lmg.hpp"
-        #include "../wear/Vest_autorifleman.hpp"
-        #include "../wear/Backpack.hpp"
+        #include "..\weapons\Lmg.hpp"
+        #include "..\wear\Vest_autorifleman.hpp"
+        #include "..\wear\Backpack.hpp"
 
     };
     class CLASS(Medic): CLASS(Base) {
         @Role(Medic);
-        #include "../wear/Vest_medic.hpp"
-        #include "../wear/Backpack_medic.hpp"
+        #include "..\wear\Vest_medic.hpp"
+        #include "..\wear\Backpack_medic.hpp"
     };
     class CLASS(Engineer): CLASS(Base) {
         @Role(Engineer);
-        #include "../wear/Backpack_engineer.hpp"
+        #include "..\wear\Backpack_engineer.hpp"
     };
     class CLASS(RiflemanMAT): CLASS(Base) {
         @Role(RiflemanMAT);
-        #include "../weapons/Mat.hpp"
-        #include "../wear/Backpack.hpp"
+        #include "..\weapons\Mat.hpp"
+        #include "..\wear\Backpack.hpp"
     };
     class CLASS(RadioOperator): CLASS(Base) {
         @Role(RadioOperator);
-        #include "../wear/Backpack_radio.hpp"
+        #include "..\wear\Backpack_radio.hpp"
     };
     class CLASS(Demolitions): CLASS(Base) {
         @Role(Demolitions);
-        #include "../wear/Backpack_demo.hpp"
+        #include "..\wear\Backpack_demo.hpp"
     };
     class CLASS(RiflemanAA): CLASS(Base) {
         @Role(RiflemanAA);
-        #include "../weapons/Aa.hpp"
-        #include "../wear/Backpack.hpp"
+        #include "..\weapons\Aa.hpp"
+        #include "..\wear\Backpack.hpp"
     };
     class CLASS(RiflemanHAT): CLASS(Base) {
         @Role(RiflemanHAT);
-        #include "../weapons/Hat.hpp"
-        #include "../wear/Backpack.hpp"
+        #include "..\weapons\Hat.hpp"
+        #include "..\wear\Backpack.hpp"
     };
     class CLASS(Machinegunner): CLASS(Base) {
         @Role(Machinegunner);
-        #include "../weapons/Mg.hpp"
-        #include "../wear/Backpack_machinegunner.hpp"
+        #include "..\weapons\Mg.hpp"
+        #include "..\wear\Backpack_machinegunner.hpp"
     };
     class CLASS(AsstMachinegunner): CLASS(Base) {
         @Role(AsstMachinegunner);
-        #include "../weapons/Rifleman.hpp"
-        #include "../wear/Backpack_machinegunner.hpp"
+        #include "..\weapons\Rifleman.hpp"
+        #include "..\wear\Backpack_machinegunner.hpp"
     };
     class CLASS(HeliPilot): CLASS(Base) {
         @Role(HeliPilot);
@@ -112,6 +142,6 @@ class CfgVehicles {
                 "rifleman_medical",
             ],
         });
-        #include "../weapons/Pdw.hpp"
+        #include "..\weapons\Pdw.hpp"
     };
 };

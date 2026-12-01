@@ -1,29 +1,53 @@
 class CfgVehicles {
-    #define TEMPLATE_FACTION QPCLASS(t3_opfor)
-    #define TEMPLATE_SIDE 0
-    #include "..\..\..\templates\statics\M2.hpp"
-    #include "../../../templates/statics/Ship.hpp"
-    #define TEMPLATE_CAMO Maze
-    #include "../../../templates/cars/Fennek.hpp"
-    #include "../../../templates/cars/Typhoon.hpp"
-    #include "../../../templates/cars/LSV.hpp"
-    #include "../../../templates/planes/C130.hpp"
-    #include "../../../templates/apc/Otokar.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO Maze_jungle
-    #include "../../../templates/tanks/T100.hpp"
-    #include "../../../templates/tanks/T100_Railgun.hpp"
-    #include "../../../templates/tanks/T100_SPG.hpp"
+    @Vehicles({
+        "faction": "t3_opfor",
+        "side": "OPFOR",
+        "camo": "Maze",
+        "vehicles": [
+            "M2_High",
+            "M2_Low",
+            "Ship_CIWS",
+            "Ship_BoxIR",
+            "Ship_BoxARH",
+            "Ship_Gun",
+            "Ship_VLS",
+            "Fennek",
+            "Fennek_HMG",
+            "Fennek_GMG",
+            "Typhoon_Bench",
+            "Typhoon_Covered",
+            "Typhoon_Cargo",
+            "Typhoon_Fuel",
+            "Typhoon_Ammo",
+            "Typhoon_Device",
+            "Typhoon_Repair",
+            "Typhoon_Medical",
+            "LSV",
+            "LSV_M134",
+            "LSV_Metis",
+            "C130",
+            "C130_Cargo",
+            "Otokar",
+            "Otokar_HMG",
+            "Otokar_RCWS",
+        ],
+    });
 
+    @Vehicles({
+        "faction": "t3_opfor",
+        "side": "OPFOR",
+        "camo": "Maze_jungle",
+        "vehicles": [
+            "T100",
+            "T100_Railgun",
+            "T100_SPG",
+        ],
+    });
 
     class PCLASS(Base);
     class CLASS(Base): PCLASS(Base) {
         displayName = "JSR Base Army Combat";
         editorSubcategory = QGCLASS(army_combat);
-    };
-    class CLASS(Rifleman): CLASS(Base) {
-        @Role(Rifleman);
-
         @Uniforms({
             "variants": {
                 "tacs_Uniform_Combat_LS_ATACS_IX": 0.75,
@@ -34,6 +58,9 @@ class CfgVehicles {
                 "t3_standard",
             ],
         });
+    };
+    class CLASS(Rifleman): CLASS(Base) {
+        @Role(Rifleman);
         @Vests({
             "variants": {
                 "V_TacVest_grn": 0.95,
@@ -76,7 +103,34 @@ class CfgVehicles {
             },
         });
     };
-
+    class CLASS(Officer): CLASS(Base) {
+        @Role(Officer);
+        @Uniforms({
+            "variants": {
+                "tacs_Uniform_Combat_LS_ATACS_IX": 1,
+            },
+            "packs": [
+                "rifleman_medical",
+            ],
+        });
+        @Headgear({
+            "JCA_H_Beret_01_olive_F": 1,
+        });
+        @Vests({
+            "variants": {
+                "synixe_mgp_vest_battle_belt_assaulter_mc": 1,
+            },
+        });
+        @Secondary({
+            "weapons": {
+                "Aegis_hgun_P320_khaki_F": {
+                    "magazinesVest": {
+                        "17Rnd_9x21_Mag": 1,
+                    },
+                },
+            },
+        });
+    };
     class CLASS(TeamLeader): CLASS(Rifleman) {
         @Role(TeamLeader);
         @Primary({
