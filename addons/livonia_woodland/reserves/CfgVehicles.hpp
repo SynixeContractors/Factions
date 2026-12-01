@@ -3,7 +3,7 @@ class CfgVehicles {
     class CLASS(Base): PCLASS(Base) {
         displayName = "Livonia Base National Reserves";
         editorSubcategory = QGCLASS(reserves);
-        
+
         @Uniforms({
             "variants": {
                 "Atlas_U_UniformBDU_03_reservist_F": 1,
@@ -16,9 +16,8 @@ class CfgVehicles {
 
         @Vests({
             "variants": {
-                "Atlas_V_OCarrierRig_CQB_oli_F": 1,
-                "Atlas_V_OCarrierRig_Lite_oli_F": 1,
-                "Atlas_V_ORigLBV_oli_F": 0.5,
+                "V_TacChestrig_grn_F": 1,
+                "V_CarrierRigKBT_01_light_EAF_F": 0.2
             },
             "packs": [
                 "t2_standard",
@@ -46,8 +45,7 @@ class CfgVehicles {
             "weapons": {
                 "arifle_MSBS65_camo_F": {
                     "magazinesVest": {
-                        "synixe_armoury_30Rnd_65x39_EPR_MSBS": 7,
-                        "synixe_armoury_30Rnd_65x39_Ball_Tracer_MSBS": 2,
+                        "30Rnd_65x39_caseless_msbs_mag_Tracer": 7,
                     }
                 },
             },
@@ -86,12 +84,11 @@ class CfgVehicles {
             "weapons": {
                 "arifle_MSBS65_GL_camo_F": {
                     "magazinesVest": {
-                        "synixe_armoury_30Rnd_65x39_EPR_MSBS": 5,
-                        "synixe_armoury_30Rnd_65x39_Ball_Tracer_MSBS": 2,
+                        "30Rnd_65x39_caseless_msbs_mag_Tracer": 7,
                         "1Rnd_HE_Grenade_shell": 6,
                         "1Rnd_Smoke_Grenade_shell": 2,
                     },
-                    "loadedPrimary": "synixe_armoury_30Rnd_65x39_EPR_MSBS",
+                    "loadedPrimary": "30Rnd_65x39_caseless_msbs_mag_Tracer",
                     "loadedSecondary": "1Rnd_HE_Grenade_shell",
                 },
             },
@@ -112,10 +109,10 @@ class CfgVehicles {
             "weapons": {
                 "LMG_Mk200_black_F": {
                     "magazinesVest": {
-                        "synixe_armoury_200Rnd_65x39_EPR_Belt": 4,
+                        "200Rnd_65x39_cased_Box": 4,
                     },
                     "magazinesBackpack": {
-                        "synixe_armoury_200Rnd_65x39_EPR_Belt": 4,
+                        "200Rnd_65x39_cased_Box": 4,
                     },
                 },
             },
@@ -127,7 +124,7 @@ class CfgVehicles {
                 "Aegis_acc_pointer_DM": 0.4,
             },
         });
-        
+
         @Backpacks({
             "variants": {
                 "B_AssaultPack_eaf_F": 1,
