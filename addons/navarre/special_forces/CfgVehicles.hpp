@@ -1,8 +1,26 @@
 class CfgVehicles {
-    #define TEMPLATE_FACTION QPCLASS(t2_opfor)
-    #define TEMPLATE_SIDE 0
-    #define TEMPLATE_CAMO GreenHex
-    #include "../../../templates/cars/LSV.hpp"
+    @Vehicles({
+        "faction": "t2_opfor",
+        "side": "OPFOR",
+        "camo": "GreenHex",
+        "vehicles": [
+            "LSV",
+            "LSV_M134",
+            "LSV_Metis",
+        ],
+    });
+    @Vehicles({
+        "faction": "t2_opfor",
+        "side": "OPFOR",
+        "camo": "CSAT_Pacific",
+        "vehicles": [
+            "Ram_AA",
+            "Ram_RCWS",
+            "Ram_M134",
+            "Ram_MRL",
+            "Ram_AT",
+        ],
+    });
 
     class PCLASS(Base);
     class CLASS(Base): PCLASS(Base) {
