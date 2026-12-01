@@ -24,7 +24,12 @@ class CfgEditorSubcategories {
     class GCLASS(reserves) {
         displayName = "Men (Reserves)";
     };
-
+    class GCLASS(forest_ranger) {
+        displayName = "Men (Forest Rangers)";
+    };
+    class GCLASS(forest_ranger_cars) {
+        displayName = "Cars (Forest Rangers)";
+    };
     class GCLASS(militia) {
         displayName = "Men (Militia)";
     };
@@ -32,9 +37,15 @@ class CfgEditorSubcategories {
         displayName = "Men (Army - Airborne)";
     };
     class GCLASS(police) {
-        displayName = "Men (Police)";
+        displayName = "Men (Police, Patrol)";
     };
     class GCLASS(police_cars) {
-        displayName = "Cars (Police)";
+        displayName = "Cars (Police, Patrol)";
+    };
+    class GCLASS(SWAT) {
+        displayName = "Men (Police, SWAT)";
+    };
+    class GCLASS(SWAT_cars) {
+        displayName = "Cars (Police, SWAT)";
     };
 };

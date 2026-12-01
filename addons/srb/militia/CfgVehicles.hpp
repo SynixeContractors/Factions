@@ -2,14 +2,8 @@
 // #include "CfgVehicles_Tank.hpp"
 // #include "CfgVehicles_Cars.hpp"
 
-
 class PCLASS2(SIDE,Base);
 class CLASS2(SIDE,Base): PCLASS2(SIDE,Base) {
-    #define TEMPLATE_FACTION QPCLASS(SIDE_FACTION)
-    #define TEMPLATE_SIDE SIDE_NUMBER
-    #undef TEMPLATE_FACTION
-    #undef TEMPLATE_SIDE
-
     displayName = "Swift Response Battalions";
     editorSubcategory = QGCLASS(Militia);
         
@@ -234,9 +228,6 @@ class CLASS2(SIDE,Autorifleman): CLASS2(SIDE,Base) {
             "": 8,
             "Aegis_optic_1p87_snd": 1,
             "Aegis_optic_1p87": 1,
-        },
-        "bipods": {
-            "bipod_01_F_blk": 1,
         },
     });
     
