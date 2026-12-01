@@ -1,41 +1,117 @@
 class CfgVehicles {
     #include "CfgVehicles_Planes.hpp"
 
-    #define TEMPLATE_FACTION QPCLASS(t2_blufor)
-    #define TEMPLATE_SIDE 1
-    #include "..\..\..\templates\statics\XM3XX.hpp"
-    #define TEMPLATE_CAMO Green
-    #include "..\..\..\templates\statics\Mk6.hpp"
-    #include "../../../templates/drones/MQ12.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO Black
-    #include "../../../templates/helicopters/Comanche.hpp"
-    #include "../../../templates/helicopters/Ghosthawk_Armed.hpp"
-    #include "../../../templates/helicopters/Ghosthawk_Medical.hpp"
-    #include "../../../templates/helicopters/Ghosthawk.hpp"
-    #include "../../../templates/helicopters/Chinook.hpp"
-    #include "../../../templates/helicopters/MD500_Military.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO Sand_green
-    #include "../../../templates/tanks/Merkava.hpp"
-    #include "../../../templates/tanks/Merkava_SPG.hpp"
-    #include "../../../templates/apc/Namer.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO Sand
-    #include "../../../templates/apc/Badger.hpp"
-    #include "../../../templates/cars/Polaris.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO Blufor
-    #include "../../../templates/cars/HEMTT.hpp"
-    #include "../../../templates/cars/MATV.hpp"
-    #include "../../../templates/drones/Shahpar.hpp"
-    #include "../../../templates/drones/UGV.hpp"
-    #undef TEMPLATE_CAMO
-    #define TEMPLATE_CAMO NATO
-    #include "../../../templates/cars/Ram_Civilian.hpp"
-    #include "../../../templates/cars/Ram_Armed.hpp"
-    #include "../../../templates/cars/Ram_Advanced.hpp"
-    #undef TEMPLATE_CAMO
+    @Vehicles({
+        "faction": "t2_blufor",
+        "side": "BLUFOR",
+        "vehicles": [
+            "XM_GMG_High",
+            "XM_GMG_Low",
+            "XM_HMG_High",
+            "XM_HMG_Low",
+        ],
+    });
+    @Vehicles({
+        "faction": "t2_blufor",
+        "side": "BLUFOR",
+        "camo": "Green",
+        "vehicles": [
+            "Mk6Mortar",
+            "MQ12",
+        ],
+    });
+    @Vehicles({
+        "faction": "t2_blufor",
+        "side": "BLUFOR",
+        "camo": "Black",
+        "vehicles": [
+            "Comanche",
+            "Comanche_Pylons",
+            "Ghosthawk_M134",
+            "Ghosthawk_Pylons",
+            "Ghosthawk_Assault",
+            "Ghosthawk_DAP",
+            "Ghosthawk_MEV",
+            "Ghosthawk",
+            "Chinook",
+            "Chinook_M134",
+            "MD500E",
+            "MD500E_Armed",
+        ],
+    });
+    @Vehicles({
+        "faction": "t2_blufor",
+        "side": "BLUFOR",
+        "camo": "Sand_green",
+        "vehicles": [
+            "Merkava",
+            "Merkava_TUSK",
+            "Merkava_SPG",
+            "Merkava_MLRS",
+            "Namer",
+            "Namer_AA",
+            "Namer_RCWS",
+            "Namer_CEV",
+        ],
+    });
+    @Vehicles({
+        "faction": "t2_blufor",
+        "side": "BLUFOR",
+        "camo": "Sand",
+        "vehicles": [
+            "Badger",
+            "Badger_Command",
+            "Badger_Mortar",
+            "Badger_ATGM",
+            "Badger_Unarmed",
+            "Polaris",
+            "Polaris_NoDoor",
+            "Polaris_Titan",
+            "Polaris_HMG",
+        ],
+    });
+    @Vehicles({
+        "faction": "t2_blufor",
+        "side": "BLUFOR",
+        "camo": "Blufor",
+        "vehicles": [
+            "HEMTT",
+            "HEMTT_Cargo",
+            "HEMTT_Flatbed",
+            "HEMTT_Repair",
+            "HEMTT_Container",
+            "HEMTT_Bench",
+            "HEMTT_Covered",
+            "HEMTT_Medical",
+            "HEMTT_Fuel",
+            "HEMTT_Ammo",
+            "HEMTT_FireTruck",
+            "MATV",
+            "MATV_HMG",
+            "MATV_GMG",
+            "Shahpar",
+            "UGV",
+            "UGV_RCWS",
+        ],
+    });
+    @Vehicles({
+        "faction": "t2_blufor",
+        "side": "BLUFOR",
+        "camo": "NATO",
+        "vehicles": [
+            "Ram",
+            "Ram_Covered",
+            "Ram_Comms",
+            "Ram_Fuel",
+            "Ram_HMG",
+            "Ram_MMG",
+            "Ram_AA",
+            "Ram_RCWS",
+            "Ram_M134",
+            "Ram_MRL",
+            "Ram_AT",
+        ],
+    });
 
     class PCLASS(Base);
     class CLASS(Base): PCLASS(Base) {
