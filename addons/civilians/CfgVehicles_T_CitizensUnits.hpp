@@ -93,26 +93,15 @@ class CLASS2(Citizen_Polo_Pants,NATION): CLASS2(Base,NATION) {
     });
 };
 
-class CLASS2(Citizen_PilotHelicopter,NATION): CLASS2(Citizen_Polo_Pants,NATION) {
+class CLASS2(Citizen_Pilot,NATION): CLASS2(Citizen_Polo_Pants,NATION) {
     SCOPE_DLC;
-    displayName = "Citizen (Pilot, Helicopter)";
+    displayName = "Citizen (Pilot)";
 
     @Headgear({
-        "H_PilotHelmetHeli_Black_RF": 1,
-        "H_PilotHelmetHeli_Blue_RF": 1,
-        "H_PilotHelmetHeli_Green_RF": 1,
-        "H_PilotHelmetHeli_Orange_RF": 1,
-        "H_PilotHelmetHeli_Red_RF": 1,
-        "H_PilotHelmetHeli_White_RF": 1,
-        "H_PilotHelmetHeli_Yellow_RF": 1,
-    });
-};
-
-class CLASS2(Citizen_PilotPlane,NATION): CLASS2(Citizen_Polo_Pants,NATION) {
-    SCOPE_DLC;
-    displayName = "Citizen (Pilot, Plane)";
-
-    @Headgear({
+        "H_Cap_headphones_blk": 1,
+        "H_Cap_marshal_blue_RF": 1,
+        "H_Cap_headphones_gry": 1,
+        "H_Cap_marshal": 1,
         "H_HeadSet_black_F": 1,
         "H_HeadSet_olive_F": 1,
         "H_HeadSet_orange_F": 1,
@@ -127,14 +116,7 @@ class CLASS2(Citizen_Summer,NATION): CLASS2(Base,NATION) {
     SCOPE_DLC;
     displayName = "Citizen (Summer)";
 
-    @Uniforms({
-        "variants": {
-            "U_C_Man_casual_6_F": 1,
-            "U_C_Man_casual_4_F": 1,
-            "U_C_Man_casual_8_F": 1,
-            "U_C_Man_casual_5_F": 1,
-        },
-    });
+    #include "wear\summer.hpp"
 };
 
 class CLASS2(Citizen_Sport,NATION): CLASS2(Base,NATION) {
@@ -211,6 +193,11 @@ class CLASS2(Citizen_Construction,NATION): CLASS2(Base,NATION) {
         },
     });
 
+    @Facewear({
+        "": 1,
+        "G_EyeProtectors_F": 2,
+    });
+
     @Headgear({
         "H_Construction_basic_orange_F": 1,
         "H_Construction_earprot_orange_F": 1,
@@ -256,4 +243,12 @@ class CLASS2(Citizen_Fisherman,NATION): CLASS2(Base,NATION) {
             "V_Pocketed_wdl_F": 0.2,
         },
     });
+};
+
+class CLASS2(Citizen_Winter,NATION): CLASS2(Base,NATION) {
+    SCOPE_DLC;
+    displayName = "Citizen (Winter)";
+
+    #include "wear\winter.hpp"
+    #include "wear\headwear_winter.hpp"
 };

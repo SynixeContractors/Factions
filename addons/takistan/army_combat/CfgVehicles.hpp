@@ -1,15 +1,105 @@
 class CfgVehicles {
-    #include "CfgVehicles_Cars.hpp"
+    // RAM
 
-    #define TEMPLATE_FACTION QPCLASS(t4_indep)
-    #define TEMPLATE_SIDE 2
-    #include "..\..\..\templates\statics\M2.hpp"
+    @Vehicles({
+        "faction": "t4_indep",
+        "side": "INDEP",
+        "camo": [
+            "Guerilla_01",
+            "Guerilla_02",
+            "Guerilla_03",
+            "Guerilla_04",
+            "Guerilla_05",
+            "Guerilla_06",
+            "Guerilla_07",
+            "Guerilla_08",
+            "Guerilla_09",
+            "Guerilla_10",
+        ],
+        "vehicles": [
+            {
+                "class": "Ram_HMG",
+                "editorPreview": "\\lxRF\\editorpreviews_rf\\Data\\CfgVehicles\\B_G_Pickup_hmg_rf.jpg",
+                "animationList": ["hide_bullbar", 0.5, "hide_snorkel", 0.25, "hide_antenna", 1, "hide_trunk_door", 0.5, "hide_frame", 0.25, "Hide_Shield", 0.5, "hide_armor_window_armor_top", 0.25],
+            },
+            {
+                "class": "Ram_Rocket",
+                "editorPreview": "\\lxrf\\editorpreviews_rf\\Data\\CfgVehicles\\B_G_Pickup_Rocket_rf.jpg",
+                "animationList": ["hide_bullbar", 0.5, "hide_snorkel", 1, "hide_armor_window_armor_top", 0.5],
+            },
+            {
+                "class": "Ram_MRL",
+                "editorPreview": "\\A3_Aegis\\EditorPreviews_F_Aegis\\Data\\CfgVehicles\\Aegis_O_A_Pickup_MRL_RF.jpg",
+                "animationList": ["hide_bullbar", 0.5, "hide_snorkel", 0.25, "hide_trunk_door", 1, "hide_sidesteps", 0.25, "hide_rack", 0.25, "hide_rack_spotlights", 0.25],
+            },
+        ],
+    });
+
+    // LUT
+    @Vehicles({
+        "faction": "t4_indep",
+        "side": "INDEP",
+        "camo": ["Ardistan", "SFIA", "Jungle", "Black", "Blue"],
+        "vehicles": [
+            "LUT_Flatbed",
+            "LUT_Cargo",
+            "LUT_Fuel",
+            "LUT_Repair",
+            "LUT_Ammo",
+            "LUT_Medical",
+            "LUT_AA",
+            "LUT_MRL",
+            "LUT_Transport",
+            "LUT_TransportCovered",
+        ],
+    });
+
+    @Vehicles({
+        "faction": "t4_indep",
+        "side": "INDEP",
+        "vehicles": [
+            "M2_High",
+            "M2_Low",
+        ],
+    });
+
+    @Vehicles({
+        "faction": "t4_indep",
+        "side": "INDEP",
+        "camo": "Sand",
+        "vehicles": [
+            "BTR",
+            "BTR_IFV",
+            "BTR_SPG",
+            "BM2_IFV1",
+            "BM2_IFV2",
+            "BM2_AA",
+        ],
+    });
+
+    @Vehicles({
+        "faction": "t4_indep",
+        "side": "INDEP",
+        "camo": "SFIA",
+        "vehicles": [
+            "T100",
+            "Mi35",
+        ],
+    });
+    @Vehicles({
+        "faction": "t4_indep",
+        "side": "INDEP",
+        "camo": "Ardistan",
+        "vehicles": [
+            "Orca",
+        ],
+    });
 
     class PCLASS(Base);
     class CLASS(Base): PCLASS(Base) {
         displayName = "Takistan Base Army Combat";
         editorSubcategory = QGCLASS(army_combat);
-        
+
         @Uniforms({
             "variants": {
                 "Atlas_U_I_Afghanka_01_ardi_full_F": 1,
@@ -230,7 +320,6 @@ class CfgVehicles {
     class CLASS(Autorifleman): CLASS(Base) {
         @Role(Autorifleman);
 
-
         @Primary({
             "weapons": {
                 "Aegis_arifle_RPK74M_F": {
@@ -264,7 +353,7 @@ class CfgVehicles {
                 },
             },
         });
-        
+
         @Backpacks({
             "variants": {
                 "B_FieldPack_khk": 1,
@@ -484,4 +573,3 @@ class CfgVehicles {
         });
     };
 };
-

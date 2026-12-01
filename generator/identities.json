@@ -74,7 +74,7 @@
         ],
         "genericNames": "Russian"
     },
-    "Illianz": {
+    "Illanz": {
         "identityTypes": [
             "Head_NATO",
             "Head_Enoch",
@@ -127,6 +127,13 @@
         ],
         "genericNames": "Chinese"
     },
+    "Joson": {
+        "identityTypes": [
+            "Head_Asian",
+            "LanguageCHI_F"
+        ],
+        "genericNames": "Korean"
+    },
     "Brienne": {
         "identityTypes": [
             "Head_Euro",
@@ -140,6 +147,20 @@
             "LanguageENGFRE_F"
         ],
         "genericNames": "TanoanMen"
+    },
+    "Marar": {
+        "identityTypes": [
+            "Head_Greek",
+            "LanguageRUS_F"
+        ],
+        "genericNames": "Russian"
+    },
+    "Krasnovia": {
+        "identityTypes": [
+            "Head_Tanoan",
+            "LanguageRUS_F"
+        ],
+        "genericNames": "Russian"
     },
     "Navarre": {
         "identityTypes": [
