@@ -473,10 +473,10 @@ class CLASS2(SIDE,Autorifleman): CLASS2(SIDE,Base) {
             },
             "LMG_Zafir_black_F": {
                 "magazinesVest": {
-                    "ACE_150Rnd_762x54_Box_tracer_yellow": 2,
+                    "150Rnd_762x54_Box_Tracer": 2,
                 },
                 "magazinesBackpack": {
-                    "ACE_150Rnd_762x54_Box_tracer_yellow": 2,
+                    "150Rnd_762x54_Box_Tracer": 2,
                 },
             },
             "LMG_03_F": {
@@ -658,7 +658,7 @@ class CLASS2(SIDE,RiflemanAA): CLASS2(SIDE,Base) {
             },
             "JCA_smg_MP5_FL_black_F": {
                 "magazinesVest": {
-                    "JCA_30Rnd_9x19_MP5_Mag": 7,
+                    "JCA_30Rnd_9x19_MP5_FMJ_Mag": 7,
                 },
             },
             "JCA_smg_UMP_VFG_black_F": {
@@ -717,7 +717,7 @@ class CLASS2(SIDE,RiflemanHAT): CLASS2(SIDE,Base) {
             },
             "JCA_smg_MP5_FL_black_F": {
                 "magazinesVest": {
-                    "JCA_30Rnd_9x19_MP5_Mag": 7,
+                    "JCA_30Rnd_9x19_MP5_FMJ_Mag": 7,
                 },
             },
             "JCA_smg_UMP_VFG_black_F": {
@@ -832,7 +832,7 @@ class CLASS2(SIDE,HeliPilot): CLASS2(SIDE,Base) {
             },
             "JCA_smg_MP5_FL_black_F": {
                 "magazinesVest": {
-                    "JCA_30Rnd_9x19_MP5_Mag": 4,
+                    "JCA_30Rnd_9x19_MP5_FMJ_Mag": 4,
                 },
             },
             "JCA_smg_UMP_VFG_black_F": {

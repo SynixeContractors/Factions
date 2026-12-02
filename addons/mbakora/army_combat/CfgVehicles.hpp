@@ -202,7 +202,7 @@ class CfgVehicles {
                 "B_AssaultPack_cbr": 1,
             },
             "magazines": {
-                "ACE_150Rnd_93x64_Mag_red": 3,
+                "150Rnd_93x64_Mag_Red": 3,
             },
         });
     };

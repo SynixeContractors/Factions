@@ -82,7 +82,7 @@ class CfgVehicles {
         @Role(Maintainer);
 
         @Headgear({
-            "Atlas_H_MilCap_nohs_ghex_F": 1,
+            "Aegis_H_Milcap_nohs_ghex_F": 1,
             "H_EarProtectors_black_F": 1,
             "H_Headset_Tactical_grn": 1,
         });

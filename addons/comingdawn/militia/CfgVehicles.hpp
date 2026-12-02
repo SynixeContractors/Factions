@@ -451,12 +451,12 @@ class CLASS2(SIDE,Base): PCLASS2(SIDE,Base) {
             },
             "JCA_smg_MP5_FL_black_F": {
                 "magazinesVest": {
-                    "JCA_30Rnd_9x19_MP5_Mag": 7,
+                    "JCA_30Rnd_9x19_MP5_FMJ_Mag": 7,
                 }
             },
             "JCA_smg_MP5_VFG_black_F": {
                 "magazinesVest": {
-                    "JCA_30Rnd_9x19_MP5_Mag": 21,
+                    "JCA_30Rnd_9x19_MP5_FMJ_Mag": 21,
                 }
             },
             "JCA_smg_UMP_black_F": {
@@ -597,11 +597,11 @@ class CLASS2(SIDE,Autorifleman): CLASS2(SIDE,Base) {
             },
             "Aegis_arifle_M4A1_grip_F": {
                 "magazinesVest": {
-                    "ACE_150Rnd_556x45_Drum_yellow": 2,
+                    "150Rnd_556x45_Drum_Mag_F": 2,
                     "30Rnd_556x45_Stanag": 4,
                 },
                 "magazinesBackpack": {
-                    "ACE_150Rnd_556x45_Drum_yellow": 2,
+                    "150Rnd_556x45_Drum_Mag_F": 2,
                 },
             },
         },
@@ -651,10 +651,10 @@ class CLASS2(SIDE,Machinegunner): CLASS2(SIDE,Autorifleman) {
         "weapons": {
             "LMG_Zafir_black_F": {
                 "magazinesVest": {
-                    "ACE_150Rnd_762x54_Box_red": 4,
+                    "150Rnd_762x54_Box": 4,
                 },
                 "magazinesBackpack": {
-                    "ACE_150Rnd_762x54_Box_tracer_red": 4,
+                    "150Rnd_762x54_Box_Tracer": 4,
                 },
             },
             "LMG_03_F": {

@@ -3,10 +3,10 @@
         "synixe_armoury_arifle_RPK15_green": {
             "probability": 0.5,
             "magazinesVest": {
-                "Aegis_45Rnd_545x39_Mag_Green_F": 2,
+                "75rnd_762x39_AK12_Mag_F": 2,
             },
             "magazinesBackpack": {
-                "Aegis_45Rnd_545x39_Mag_Green_F": 3,
+                "75rnd_762x39_AK12_Mag_F": 3,
             },
         },
         "Aegis_arifle_RPK74M_F": {

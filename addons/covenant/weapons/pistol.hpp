@@ -39,7 +39,7 @@
         "hgun_G17_black_F": {
             "probability": 1,
             "magazinesUniform": {
-                "16Rnd_9x21_Mag_v2": 2,
+                "17Rnd_9x21_Mag": 2,
             },
         },
         "hgun_Glock19_RF": {
@@ -63,13 +63,13 @@
         "hgun_Rook40_F": {
             "probability": 1,
             "magazinesUniform": {
-                "16Rnd_9x21_Mag_v2": 2,
+                "17Rnd_9x21_Mag": 2,
             },
         },
         "Aegis_hgun_P320_black_F": {
             "probability": 1,
             "magazinesUniform": {
-                "16Rnd_9x21_Mag_v2": 2,
+                "17Rnd_9x21_Mag": 2,
             },
         },
         "Aegis_hgun_Pistol_R57_F": {

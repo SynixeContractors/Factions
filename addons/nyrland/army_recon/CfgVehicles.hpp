@@ -191,7 +191,7 @@ class CfgVehicles {
                         "1Rnd_HE_Grenade_shell": 6,
                         "1Rnd_Smoke_Grenade_shell": 2,
                     },
-                    "loadedPrimary": "30Rnd_556x45_Stanag",
+                    "loadedPrimary": "30Rnd_556x45_AUG_Mag_F",
                     "loadedSecondary": "1Rnd_HE_Grenade_shell",
                 },
             },
@@ -215,10 +215,10 @@ class CfgVehicles {
             "weapons": {
                 "LMG_Zafir_black_F": {
                     "magazinesVest": {
-                        "ACE_150Rnd_762x54_Box_red": 4,
+                        "150Rnd_762x54_Box": 4,
                     },
                     "magazinesBackpack": {
-                        "ACE_150Rnd_762x54_Box_tracer_red": 4,
+                        "150Rnd_762x54_Box_Tracer": 4,
                     },
                 },
             },

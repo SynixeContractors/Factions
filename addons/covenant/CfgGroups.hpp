@@ -1,7 +1,7 @@
 class CfgGroups {
     @ForSides(BLUFOR,OPFOR,INDEP)
     class $GROUP {
-        class CLASS(DOUBLES(t4,$LOWER)) {
+        class CLASS($LOWER) {
             name = "[T4] The Covenant";
             @For(Identities)
                 @Groups(T4,Army_Combat_$1_$UPPER);

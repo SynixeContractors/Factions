@@ -549,10 +549,10 @@ class CfgVehicles {
             "weapons": {
                 "MMG_02_black_F": {
                     "magazinesVest": {
-                        "ACE_130Rnd_338_Mag_green": 2,
+                        "130Rnd_338_Mag": 2,
                     },
                     "magazinesBackpack": {
-                        "ACE_130Rnd_338_Mag_green": 3,
+                        "130Rnd_338_Mag": 3,
                     },
                 },
             },
@@ -580,7 +580,7 @@ class CfgVehicles {
                 "B_FieldPack_khk": 1,
             },
             "magazines": {
-                "ACE_130Rnd_338_Mag_green": 3,
+                "130Rnd_338_Mag": 3,
             },
         });
     };
@@ -665,7 +665,7 @@ class CfgVehicles {
 
         @Launchers({
             "weapons": {
-                "launch_launch_O_Titan_camo_FB_Titan_F": {
+                "launch_O_Titan_camo_F": {
                     "magazinesBackpack": {
                         "Titan_AA": 2,
                     },

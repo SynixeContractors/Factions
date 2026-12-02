@@ -168,7 +168,7 @@ class CfgVehicles {
                         "1Rnd_HE_Grenade_shell": 6,
                         "1Rnd_Smoke_Grenade_shell": 2,
                     },
-                    "loadedPrimary": "30Rnd_556x45_Stanag",
+                    "loadedPrimary": "30Rnd_545x39_Black_Mag_Tracer_F",
                     "loadedSecondary": "1Rnd_HE_Grenade_shell",
                 },
             },

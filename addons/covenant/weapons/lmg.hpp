@@ -21,13 +21,13 @@
         "arifle_Mk20_black_F": {
             "probability": 1,
             "magazinesVest": {
-                "75Rnd_556x45_Stanag_green_lxWS": 5,
+                "30Rnd_556x45_Stanag_green": 12,
             },
         },
         "arifle_Mk20_plain_F": {
             "probability": 1,
             "magazinesVest": {
-                "75Rnd_556x45_Stanag_green_lxWS": 5,
+                "30Rnd_556x45_Stanag_green": 12,
             },
         },
         "Atlas_Arifle_famasG2_F": {

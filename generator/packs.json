@@ -4,7 +4,7 @@
             ["ACE_elasticBandage", 4],
             ["ACE_packingBandage", 4],
             ["ACE_tourniquet", 1],
-            ["ACE_split", 2]
+            ["ACE_splint", 2]
         ],
         "magazines": [
             ["ACE_painkillers", 1]

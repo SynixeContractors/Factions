@@ -11,7 +11,7 @@
         "synixe_factions_clothing_summer_shorts_blue_blue": 1,
         "synixe_factions_clothing_summer_shorts_blue_green": 1,
         "synixe_factions_clothing_summer_shorts_yellow_black": 1,
-        "synixe_factions_clothing_summer_shorts_yellow_greem": 1,
+        "synixe_factions_clothing_summer_shorts_yellow_green": 1,
 
         "synixe_factions_clothing_summer_shorts_green_blue": 1,
         "synixe_factions_clothing_summer_shorts_green_green": 1,

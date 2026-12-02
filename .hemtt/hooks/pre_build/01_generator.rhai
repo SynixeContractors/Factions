@@ -297,7 +297,11 @@ fn groups(args, context) {
             match_type += parts[i];
         }
     }
+    // Groups belong to the faction class they are nested in, the tier only picks the templates
     let faction = to_lower(tier) + "_" + to_lower(context["group_side"]);
+    if "group_faction" in context && context["group_faction"] != "" {
+        faction = context["group_faction"];
+    }
     let side = switch context["group_side"] {
         "BLUFOR" => 1,
         "OPFOR" => 0,
@@ -963,6 +967,20 @@ fn build_item_variables(item) {
     return item_data;
 }
 
+// `class CLASS(t4_opfor) {` or `class CLASS(DOUBLES(t4,opfor)) {` to `t4_opfor`
+fn faction_class_name(line) {
+    if !line.starts_with("class CLASS(") || !line.ends_with(") {") {
+        return "";
+    }
+    let name = line.sub_string(12, line.len() - 15);
+    if name.starts_with("DOUBLES(") && name.ends_with(")") {
+        name = name.sub_string(8, name.len() - 9);
+        name.replace(",", "_");
+    }
+    name.replace(" ", "");
+    return name;
+}
+
 fn process_block_iterations(block, parent_variables, iteration_items, iter_type) {
     let context = #{
     };
@@ -1055,12 +1073,20 @@ fn process_lines(lines, start_index, variables, context) {
             }
             if trimmed_line == "class INDEP {" {
                 context["group_side"] = "INDEP";
+                context["expect_faction"] = true;
             } else if trimmed_line == "class EAST {" {
                 context["group_side"] = "OPFOR";
+                context["expect_faction"] = true;
             } else if trimmed_line == "class WEST {" {
                 context["group_side"] = "BLUFOR";
+                context["expect_faction"] = true;
             } else if trimmed_line == "class CIV {" {
                 context["group_side"] = "CIV";
+                context["expect_faction"] = true;
+            } else if "expect_faction" in context && context["expect_faction"] && trimmed_line.starts_with("class ") {
+                // The faction class groups are nested in, their faction is this class
+                context["group_faction"] = faction_class_name(trimmed_line);
+                context["expect_faction"] = false;
             }
             replacement += processed_line + "\n";
         }

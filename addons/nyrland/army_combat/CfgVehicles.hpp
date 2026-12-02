@@ -430,10 +430,10 @@ class CfgVehicles {
             "weapons": {
                 "LMG_Zafir_black_F": {
                     "magazinesVest": {
-                        "ACE_150Rnd_762x54_Box_red": 4,
+                        "150Rnd_762x54_Box": 4,
                     },
                     "magazinesBackpack": {
-                        "ACE_150Rnd_762x54_Box_tracer_red": 4,
+                        "150Rnd_762x54_Box_Tracer": 4,
                     },
                 },
             },
@@ -482,10 +482,10 @@ class CfgVehicles {
             "weapons": {
                 "MMG_01_black_F": {
                     "magazinesVest": {
-                        "ACE_150Rnd_93x64_Mag_red": 2,
+                        "150Rnd_93x64_Mag_Red": 2,
                     },
                     "magazinesBackpack": {
-                        "ACE_150Rnd_93x64_Mag_red": 3,
+                        "150Rnd_93x64_Mag_Red": 3,
                     },
                 },
             },
@@ -527,7 +527,7 @@ class CfgVehicles {
                 "B_AssaultPack_wdl_F": 1,
             },
             "magazines": {
-                "ACE_150Rnd_93x64_Mag_red": 3,
+                "150Rnd_93x64_Mag_Red": 3,
             },
         });
     };
@@ -714,7 +714,7 @@ class CfgVehicles {
             "weapons": {
                 "JCA_smg_MP5_FL_black_F": {
                     "magazinesVest": {
-                        "JCA_30Rnd_9x19_MP5_Mag": 5,
+                        "JCA_30Rnd_9x19_MP5_FMJ_Mag": 5,
                     }
                 },
             },

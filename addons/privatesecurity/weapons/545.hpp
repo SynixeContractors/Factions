@@ -12,7 +12,7 @@
                 "30Rnd_545x39_AK12_Mag_F": 4,
             },
         },
-        "arifle_AK12_F": {
+        "arifle_AK12_545_arid_F": {
             "probability": 1,
             "magazinesVest": {
                 "30Rnd_545x39_AK12_Mag_F": 4,

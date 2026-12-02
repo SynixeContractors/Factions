@@ -87,25 +87,25 @@
         "Aegis_arifle_SR25_blk_F": {
             "probability": 1,
             "magazinesVest": {
-                "20Rnd_762x51_Mag": 4,
+                "Aegis_20Rnd_762x51_SMAG": 4,
             },
         },
         "Aegis_arifle_SR25_snd_F": {
             "probability": 1,
             "magazinesVest": {
-                "20Rnd_762x51_Mag": 4,
+                "Aegis_20Rnd_762x51_Sand_SMAG": 4,
             },
         },
         "Aegis_arifle_SR25_MR_snd_F": {
             "probability": 1,
             "magazinesVest": {
-                "20Rnd_762x51_Mag": 4,
+                "Aegis_20Rnd_762x51_Sand_SMAG": 4,
             },
         },
         "Aegis_arifle_SR25_MR_blk_F": {
             "probability": 1,
             "magazinesVest": {
-                "20Rnd_762x51_Mag": 4,
+                "Aegis_20Rnd_762x51_SMAG": 4,
             },
         },
         "srifle_DMR_07_blk_F": {
