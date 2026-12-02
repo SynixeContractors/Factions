@@ -19,7 +19,7 @@ class CfgVehicles {
         editorSubcategory = QGCLASS(police);
         @Primary({
             "pointers": {
-                "acc_flashlight": 1,
+                "acc_flashlight_pistol": 1,
             },
         });
         @Secondary({
