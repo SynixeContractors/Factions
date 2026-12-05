@@ -549,10 +549,10 @@ class CfgVehicles {
             "weapons": {
                 "MMG_02_black_F": {
                     "magazinesVest": {
-                        "130Rnd_338_Mag": 2,
+                        "ACE_130Rnd_338_Mag_green": 2,
                     },
                     "magazinesBackpack": {
-                        "130Rnd_338_Mag": 3,
+                        "ACE_130Rnd_338_Mag_green": 3,
                     },
                 },
             },
@@ -580,7 +580,7 @@ class CfgVehicles {
                 "B_FieldPack_khk": 1,
             },
             "magazines": {
-                "130Rnd_338_Mag": 3,
+                "ACE_130Rnd_338_Mag_green": 3,
             },
         });
     };

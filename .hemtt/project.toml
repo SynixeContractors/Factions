@@ -17,6 +17,7 @@ workshop = [
     "synixe:@ace_noactionmenu",
     "synixe:@ace_nocrosshair",
     "synixe:@ace",
+    "synixe:@ace_tracers",
     "synixe:@aegis_atlas",
     "synixe:@aegis_opposing_forces",
     "synixe:@aegis",

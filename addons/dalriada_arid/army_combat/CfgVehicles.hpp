@@ -200,7 +200,7 @@ class CfgVehicles {
                 "B_FieldPack_semiarid": 1,
             },
             "magazines": {
-                "150Rnd_93x64_Mag_Red": 3,
+                "ACE_150Rnd_93x64_Mag_red": 3,
             },
         });
     };

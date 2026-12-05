@@ -473,10 +473,10 @@ class CLASS2(SIDE,Autorifleman): CLASS2(SIDE,Base) {
             },
             "LMG_Zafir_black_F": {
                 "magazinesVest": {
-                    "150Rnd_762x54_Box_Tracer": 2,
+                    "ACE_150Rnd_762x54_Box_tracer_yellow": 2,
                 },
                 "magazinesBackpack": {
-                    "150Rnd_762x54_Box_Tracer": 2,
+                    "ACE_150Rnd_762x54_Box_tracer_yellow": 2,
                 },
             },
             "LMG_03_F": {

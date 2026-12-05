@@ -597,11 +597,11 @@ class CLASS2(SIDE,Autorifleman): CLASS2(SIDE,Base) {
             },
             "Aegis_arifle_M4A1_grip_F": {
                 "magazinesVest": {
-                    "150Rnd_556x45_Drum_Mag_F": 2,
+                    "ACE_150Rnd_556x45_Drum_yellow": 2,
                     "30Rnd_556x45_Stanag": 4,
                 },
                 "magazinesBackpack": {
-                    "150Rnd_556x45_Drum_Mag_F": 2,
+                    "ACE_150Rnd_556x45_Drum_yellow": 2,
                 },
             },
         },
@@ -651,10 +651,10 @@ class CLASS2(SIDE,Machinegunner): CLASS2(SIDE,Autorifleman) {
         "weapons": {
             "LMG_Zafir_black_F": {
                 "magazinesVest": {
-                    "150Rnd_762x54_Box": 4,
+                    "ACE_150Rnd_762x54_Box_red": 4,
                 },
                 "magazinesBackpack": {
-                    "150Rnd_762x54_Box_Tracer": 4,
+                    "ACE_150Rnd_762x54_Box_tracer_red": 4,
                 },
             },
             "LMG_03_F": {

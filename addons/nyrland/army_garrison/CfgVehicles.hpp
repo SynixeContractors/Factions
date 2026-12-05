@@ -111,7 +111,7 @@ class CfgVehicles {
             "weapons": {
                 "LMG_Zafir_black_F": {
                     "magazinesVest": {
-                        "150Rnd_762x54_Box": 4,
+                        "ACE_150Rnd_762x54_Box_red": 4,
                     }
                 }
             },

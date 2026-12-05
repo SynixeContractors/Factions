@@ -3,6 +3,6 @@
         "B_AssaultPack_rgr": 1,
     },
     "magazines": {
-        "130Rnd_338_Mag": 2,
+        "ACE_130Rnd_338_Mag_green": 2,
     },
 });
