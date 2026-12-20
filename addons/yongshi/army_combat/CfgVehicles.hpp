@@ -40,6 +40,8 @@ class CfgVehicles {
             "variants": {
                 "Atlas_U_I_Afghanka_01_ardi_half_F": 1,
                 "Atlas_U_I_Afghanka_02_ardi_half_F": 1,
+                "Atlas_U_I_Afghanka_01_ardi_full_F": 1,
+                "Atlas_U_I_Afghanka_02_ardi_full_F": 1,
             },
             "packs": [
                 "rifleman_medical",
