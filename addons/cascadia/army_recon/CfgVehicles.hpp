@@ -39,13 +39,13 @@ class CfgVehicles {
             "H_Booniehat_whex_F": 1,
             "H_Booniehat_whex_hs_F": 1,
             "H_Watchcap_camo": 1,
-            "H_Cap_headphones": 1,
-            "H_Cap_headphones_rvs": 1,
+            "synixe_mgp_h_cap_rgr_earphones": 1,
+            "synixe_mgp_h_cap_rgr": 1,
         });
 
         @Facewear({
             "JCA_G_balaclava_01_black_F": 1,
-            "synixe_mgp_f_face_shield_blk": 1,
+            "JCA_G_FaceMask_01_black_F": 1,
             "G_Shemag_oli": 1,
         });
 
