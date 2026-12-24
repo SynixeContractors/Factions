@@ -1,6 +1,6 @@
 @Primary({
     "weapons": {
-        "arifle_CTAR_GL_blk_F": {
+        "arifle_CTAR_GL_ghex_F": {
             "magazinesVest": {
                 "30Rnd_580x42_Mag_F": 7,
                 "1Rnd_HE_Grenade_shell": 4,
@@ -11,10 +11,7 @@
         },
     },
     "optics": {
-        "optic_LRCO_blk_F": 1,
+        "optic_Arco_ghex_F": 1,
         "optic_ACO_grn": 2,
     },
-    "pointers": {
-        "ACE_DBAL_A3_Green": 1,
-    }
 });

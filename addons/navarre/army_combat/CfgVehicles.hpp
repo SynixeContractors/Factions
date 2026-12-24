@@ -85,7 +85,7 @@ class CfgVehicles {
 
         @Vests({
             "variants": {
-                "JCA_V_CarrierRigKBT_01_CQB_olive_F": 1,
+                "JCA_V_CarrierRigKBT_01_CQB_olive_F": 2,
                 "JCA_V_CarrierRigKBT_01_combat_olive_F": 1,
             },
             "packs": [
@@ -100,6 +100,9 @@ class CfgVehicles {
             "muzzles": {
                 "": 4,
                 "muzzle_snds_58_blk_F": 1,
+            },
+            "pointers": {
+                "ACE_DBAL_A3_Green": 1,
             },
         });
 
@@ -116,16 +119,19 @@ class CfgVehicles {
         });
 
         @Headgear({
-            "H_HelmetSpecter_cover_uhex_F": 1,
+            "H_HelmetSpecter_cover_uhex_F": 2,
+            "H_HelmetSpecter_cover_ghex_F": 1,
+            "H_HelmetSpecter_headset_F": 1,
         });
 
         @Facewear({
             "JCA_G_balaclava_01_glasses_black_F": 1,
             "JCA_G_balaclava_01_glasses_olive_F": 1,
-            "synixe_mgp_f_face_shield_rgr_ess": 1,
-            "synixe_mgp_f_face_shield_blk_ess": 1,
+            "JCA_G_FaceMask_01_olive_F": 1,
+            "JCA_G_FaceMask_01_glasses_olive_F": 1,
+            "JCA_G_FaceMask_01_black_F": 1,
+            "JCA_G_FaceMask_01_glasses_black_F": 1,
             "JCA_G_Glasses_Tactical_tinted_black_F": 1,
-            "synixe_mgp_f_ess": 1,
         });
 
         @Assigned(Military);
@@ -218,7 +224,7 @@ class CfgVehicles {
 
         @Launchers({
             "weapons": {
-                "launch_RPG32_black_F": {
+                "launch_RPG32_ghex_F": {
                     "magazinesBackpack": {
                         "RPG32_F": 2,
                         "RPG32_HE_F": 1,
@@ -239,7 +245,7 @@ class CfgVehicles {
 
         @Launchers({
             "weapons": {
-                "launch_B_Titan_olive_F": {
+                "launch_O_Titan_ghex_F": {
                     "magazinesBackpack": {
                         "Titan_AA": 2,
                     },
@@ -259,7 +265,7 @@ class CfgVehicles {
 
         @Launchers({
             "weapons": {
-                "launch_I_Titan_short_F": {
+                "launch_O_Titan_short_ghex_F": {
                     "magazinesBackpack": { 
                         "Titan_AT": 2,
                     },

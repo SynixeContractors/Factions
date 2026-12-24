@@ -37,40 +37,16 @@ class CfgVehicles {
         });
 
         @Headgear({
-            "H_Booniehat_mgrn": 1,
-            "H_Watchcap_camo_hs": 1,
-            "synixe_mgp_h_cap_gry": 1,
-            "synixe_mgp_h_cap_gry_earphones": 1,
-            "synixe_mgp_h_cap_rgr": 1,
-            "synixe_mgp_h_cap_rgr_earphones": 1,
+            "JCA_H_Boonie_01_headset_olive_F": 1,
+            "JCA_H_Boonie_01_olive_F": 1,
+            "JCA_H_Beanie_01_headset_olive_F": 1,
+            "JCA_H_Beanie_01_olive_F": 1,
+            "JCA_H_Headset_Combat_01_olive_F": 1,
         });
 
         @Facewear({
-            "synixe_mgp_f_face_shield_rgr": 1,
-            "synixe_mgp_f_face_shield_rgr_tactical": 1,
-            "synixe_mgp_f_tactical": 1,
-            "": 1,
-        });
-
-        #include "..\weapons\Rifleman.hpp"
-
-        @Primary({
-            "muzzles": {
-                "": 1,
-                "muzzle_snds_58_blk_F": 1,
-            },
-        });
-
-        @Secondary({
-            "weapons": {
-                "": 0.6,
-                "hgun_Pistol_heavy_01_black_F": {
-                    "probability": 0.4,
-                    "magazinesVest": {
-                        "11Rnd_45ACP_Mag": 3,
-                    },
-                },
-            },
+            "JCA_G_balaclava_01_olive_F": 1,
+            "JCA_G_balaclava_01_glasses_olive_F": 1,
         });
 
         @Binoculars({
@@ -85,10 +61,23 @@ class CfgVehicles {
     class CLASS(Rifleman): CLASS(Base) {
         @Role(Rifleman);
 
+        #include "..\weapons\Rifleman.hpp"
+
+        @Primary({
+            "muzzles": {
+                "": 1,
+                "muzzle_snds_58_ghex_F": 2,
+            },
+            "pointers": {
+                "ACE_DBAL_A3_Green": 1,
+            },
+        });
     };
 
     class CLASS(SquadLeader): CLASS(Rifleman) {
         @Role(SquadLeader);
+
+        #include "..\weapons\Secondary.hpp"
 
         @Binoculars({
             "weapons": {
@@ -101,27 +90,29 @@ class CfgVehicles {
         @Role(TeamLeader);
 
         #include "..\weapons\TeamLeader.hpp"
+
+        @Primary({
+            "muzzles": {
+                "": 1,
+                "muzzle_snds_58_ghex_F": 1,
+            },
+            "pointers": {
+                "ACE_DBAL_A3_Green": 1,
+            },
+        });
     };
 
     class CLASS(Autorifleman): CLASS(Base) {
         @Role(Autorifleman);
 
+        #include "..\weapons\Autorifleman.hpp"
+
         @Primary({
-            "weapons": {
-                "arifle_CTARS_blk_F": {
-                    "magazinesVest": {
-                        "100Rnd_580x42_Mag_F": 6,
-                    },
-                },
-            },
-            "optics": {
-                "optic_LRCO_blk_F": 1,
+            "muzzles": {
+                "muzzle_snds_58_ghex_F": 1,
             },
             "pointers": {
                 "ACE_DBAL_A3_Green": 1,
-            },
-            "muzzles": {
-                "muzzle_snds_58_blk_F": 1,
             },
         });
     };
@@ -130,10 +121,14 @@ class CfgVehicles {
         @Role(Marksman);
 
         #include "..\weapons\Marksman.hpp"
+        #include "..\weapons\Secondary.hpp"
 
         @Primary({
             "muzzles": {
-                "muzzle_snds_65_TI_blk_F": 1,
+                "muzzle_snds_65_TI_ghex_F": 1,
+            },
+            "pointers": {
+                "ACE_DBAL_A3_Green": 1,
             },
         });
 
@@ -144,7 +139,7 @@ class CfgVehicles {
         });
     };
 
-    class CLASS(Medic): CLASS(Base) {
+    class CLASS(Medic): CLASS(Rifleman) {
         @Role(Medic);
 
         @Backpacks({
@@ -157,12 +152,12 @@ class CfgVehicles {
         });
     };
 
-    class CLASS(RiflemanMAT): CLASS(Base) {
+    class CLASS(RiflemanMAT): CLASS(Rifleman) {
         @Role(RiflemanMAT);
 
         @Launchers({
             "weapons": {
-                "launch_RPG32_black_F": {
+                "launch_RPG32_ghex_F": {
                     "magazinesBackpack": {
                         "RPG32_F": 2,
                         "RPG32_HE_F": 1,
@@ -178,7 +173,7 @@ class CfgVehicles {
         });
     };
 
-    class CLASS(RadioOperator): CLASS(Base) {
+    class CLASS(RadioOperator): CLASS(Rifleman) {
         @Role(RadioOperator);
 
         @Backpacks({
@@ -188,7 +183,7 @@ class CfgVehicles {
         });
     };
 
-    class CLASS(Engineer): CLASS(Base) {
+    class CLASS(Engineer): CLASS(Rifleman) {
         @Role(Engineer);
 
         @Backpacks({
@@ -201,7 +196,7 @@ class CfgVehicles {
         });
     };
 
-    class CLASS(Demolitions): CLASS(Base) {
+    class CLASS(Demolitions): CLASS(Rifleman) {
         @Role(Demolitions);
 
         @Backpacks({
@@ -221,12 +216,15 @@ class CfgVehicles {
         });
     };
 
-    class CLASS(Spotter): CLASS(Base) {
+    class CLASS(Spotter): CLASS(Rifleman) {
         @Role(Spotter);
         
         @Primary({
             "optics": {
-                "optic_DMS": 1,
+                "optic_DMS_ghex_F": 1,
+            },
+            "muzzles": {
+                "muzzle_snds_58_ghex_F": 1,
             },
         });
 
@@ -241,16 +239,9 @@ class CfgVehicles {
         @Role(Sniper);
 
         #include "..\weapons\Sniper.hpp"
+        #include "..\weapons\Secondary.hpp"
 
         @Secondary({
-            "weapons": {
-                "hgun_Pistol_heavy_01_black_F": {
-                    "probability": 1,
-                    "magazinesVest": {
-                        "11Rnd_45ACP_Mag": 3,
-                    },
-                },
-            },
             "muzzles": {
                 "muzzle_snds_acp": 1,
             },

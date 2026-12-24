@@ -14,10 +14,12 @@ class CfgVehicles {
         });
 
         @Facewear({
-            "": 2,
             "JCA_G_balaclava_01_glasses_black_F": 1,
             "JCA_G_balaclava_01_glasses_olive_F": 1,
-            "JCA_G_Glasses_Tactical_tinted_black_F": 2,
+            "JCA_G_FaceMask_01_olive_F": 1,
+            "JCA_G_FaceMask_01_glasses_olive_F": 1,
+            "JCA_G_FaceMask_01_black_F": 1,
+            "JCA_G_FaceMask_01_glasses_black_F": 1,
         });
 
         @Assigned(Military);
@@ -37,11 +39,18 @@ class CfgVehicles {
 
         @Headgear({
             "JCA_H_Beret_01_olive_F": 1,
-            "JCA_H_Beret_01_headset_olive_F": 1,
-            "H_HelmetSpecter_cover_uhex_F": 1,
+            "JCA_H_Beanie_01_olive_F": 1,
+            "JCA_H_Cap_Military_01_olive_F": 1,
+            "H_HelmetSpecter_F": 1,
         });
 
         #include "..\weapons\Rifleman.hpp"
+
+        @Primary({
+            "pointers": {
+                "saber_light_lxWS": 1,
+            },
+        });
     };
 
     class CLASS(TeamLeader): CLASS(Rifleman) {
@@ -74,7 +83,8 @@ class CfgVehicles {
 
         @Headgear({
             "": 1,
-            "H_Booniehat_mgrn": 1,
+            "JCA_H_Beanie_01_olive_F": 1,
+            "JCA_H_Cap_Military_01_olive_F": 1,
             "H_EarProtectors_black_F": 1,
             "JCA_H_Headset_Combat_01_olive_F": 1,
         });

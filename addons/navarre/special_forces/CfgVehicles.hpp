@@ -51,24 +51,27 @@ class CfgVehicles {
         });
 
         @Facewear({
+            "JCA_G_balaclava_01_black_F": 1,
             "JCA_G_balaclava_01_glasses_black_F": 1,
-            "synixe_mgp_f_face_shield_wht_tactical": 1,
+            "JCA_G_balaclava_01_olive_F": 1,
+            "JCA_G_balaclava_01_glasses_olive_F": 1,
         });
 
         @Primary({
             "weapons": {
-                "arifle_CTAR_blk_F": {
+                "arifle_CTAR_ghex_F": {
                     "magazinesVest": {
                         "30Rnd_580x42_Mag_F": 7,
                     }
                 },
             },
             "optics": {
-                "optic_Holosight_blk_F": 1,
-                "optic_LRCO_blk_F": 1,
+                "JCA_optic_IHO_olive": 1,
+                "JCA_optic_IHO_olive_magnifier": 1,
+                "optic_Arco_ghex_F": 1,
             },
             "muzzles": {
-                "muzzle_snds_58_blk_F": 1,
+                "muzzle_snds_58_ghex_F": 1,
             },
             "pointers": {
                 "ACE_DBAL_A3_Green": 1,
@@ -133,7 +136,7 @@ class CfgVehicles {
 
         @Primary({
             "weapons": {
-                "arifle_CTAR_GL_blk_F": {
+                "arifle_CTAR_GL_ghex_F": {
                     "magazinesVest": {
                         "30Rnd_580x42_Mag_F": 7,
                         "1Rnd_HE_Grenade_shell": 4,
@@ -144,11 +147,12 @@ class CfgVehicles {
                 },
             },
             "optics": {
-                "optic_Holosight_blk_F": 1,
-                "optic_LRCO_blk_F": 1,
+                "JCA_optic_IHO_olive": 1,
+                "JCA_optic_IHO_olive_magnifier": 1,
+                "optic_Arco_ghex_F": 1,
             },
             "muzzles": {
-                "muzzle_snds_58_blk_F": 1,
+                "muzzle_snds_58_ghex_F": 1,
             },
             "pointers": {
                 "ACE_DBAL_A3_Green": 1,
@@ -171,18 +175,19 @@ class CfgVehicles {
 
         @Primary({
             "weapons": {
-                "arifle_CTARS_blk_F": {
+                "arifle_CTARS_ghex_F": {
                     "magazinesVest": {
                         "100Rnd_580x42_Mag_F": 6,
                     },
                 },
             },
             "optics": {
-                "optic_Holosight_blk_F": 1,
-                "optic_LRCO_blk_F": 1,
+                "JCA_optic_IHO_olive": 1,
+                "JCA_optic_IHO_olive_magnifier": 1,
+                "optic_Arco_ghex_F": 1,
             },
             "muzzles": {
-                "muzzle_snds_58_blk_F": 1,
+                "muzzle_snds_58_ghex_F": 1,
             },
             "pointers": {
                 "ACE_DBAL_A3_Green": 1,
@@ -195,17 +200,17 @@ class CfgVehicles {
 
         @Primary({
             "weapons": {
-                "arifle_CTARS_blk_F": {
+                "arifle_CTAR_ghex_F": {
                     "magazinesVest": {
                         "30Rnd_580x42_Mag_F": 7,
                     },
                 },
             },
             "optics": {
-                "optic_DMS": 1,
+                "optic_DMS_ghex_F": 1,
             },
             "muzzles": {
-                "muzzle_snds_58_blk_F": 1,
+                "muzzle_snds_58_ghex_F": 1,
             },
             "pointers": {
                 "ACE_DBAL_A3_Green": 1,
@@ -249,7 +254,7 @@ class CfgVehicles {
 
         @Launchers({
             "weapons": {
-                "launch_RPG32_black_F": {
+                "launch_RPG32_ghex_F": {
                     "magazinesBackpack": {
                         "RPG32_F": 2,
                         "RPG32_HE_F": 1,
@@ -330,14 +335,14 @@ class CfgVehicles {
 
         @Primary({
             "weapons": {
-                "srifle_GM6_F": {
+                "srifle_GM6_ghex_F": {
                     "magazinesVest": {
                         "5Rnd_127x108_Mag": 8,
                     },
                 },
             },
             "optics": {
-                "optic_LRPS": 1,
+                "optic_LRPS_ghex_F": 1,
                 "optic_tws_sniper": 1,
             },
         });

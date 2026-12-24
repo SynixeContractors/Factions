@@ -1,6 +1,6 @@
 @Primary({
     "weapons": {
-        "MMG_01_black_F": {
+        "MMG_01_ghex_F": {
             "magazinesVest": {
                 "150Rnd_93x64_Mag": 2,
             },
@@ -11,10 +11,7 @@
     },
     "optics": {
         "": 0.6,
-        "optic_LRCO_blk_F": 0.4,
-    },
-    "pointers": {
-        "ACE_DBAL_A3_Green": 1,
+        "optic_Arco_ghex_F": 0.4,
     },
     "bipod": {
         "bipod_01_F_blk": 1,
