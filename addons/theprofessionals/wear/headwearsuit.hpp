@@ -7,5 +7,5 @@
     "G_Bandanna_aviator": 1,
     "JCA_G_balaclava_01_black_F": 1,
     "G_Spectacles_Tinted": 1,
-    "synixe_mgp_f_face_shield_blk": 1,
+    "JCA_G_FaceMask_01_black_F": 1,
 });
