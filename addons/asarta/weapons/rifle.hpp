@@ -1,7 +1,13 @@
 @Primary({
     "weapons": {
         "arifle_AKM_F": {
-            "probability": 0.8,
+            "probability": 0.1,
+            "magazinesVest": {
+                "30Rnd_762x39_Mag_Tracer_F": 8,
+            },
+        },
+        "arifle_AKM_FL_F": {
+            "probability": 0.7,
             "magazinesVest": {
                 "30Rnd_762x39_Mag_Tracer_F": 8,
             },
