@@ -1,6 +1,7 @@
 class B_CTRG_Soldier_F;
 class B_CTRG_Soldier_2_F;
 class B_CTRG_Soldier_3_F;
+class B_Kitbag_mcamo;
 
 class CLASS(uniform): B_CTRG_Soldier_F {
     uniformClass = QCLASS(uniform);
@@ -20,4 +21,7 @@ class CLASS(uniform_rolled): B_CTRG_Soldier_3_F {
     hiddenSelectionsTextures[] = {
         QPATHTOF(data\combat_uniform.paa),
     };
+};
+class CLASS(kitbag): B_Kitbag_mcamo {
+    hiddenSelectionsTextures[] = {QPATHTOF(data\kitbag.paa)};
 };

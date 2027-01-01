@@ -1,6 +1,6 @@
 class CfgVehicles {
     @Vehicles({
-        "faction": "t3_indep",
+        "faction": "t3_opfor",
         "side": "INDEP",
         "camo": "Ru",
         "vehicles": [
@@ -21,7 +21,7 @@ class CfgVehicles {
     });
 
     @Vehicles({
-        "faction": "t3_indep",
+        "faction": "t3_opfor",
         "side": "INDEP",
         "camo": "Ru_ru",
         "vehicles": [
@@ -31,7 +31,7 @@ class CfgVehicles {
     });
 
     @Vehicles({
-        "faction": "t3_indep",
+        "faction": "t3_opfor",
         "side": "INDEP",
         "camo": "Guerilla_09",
         "vehicles": [
@@ -50,7 +50,7 @@ class CfgVehicles {
     });
 
     @Vehicles({
-        "faction": "t3_indep",
+        "faction": "t3_opfor",
         "side": "INDEP",
         "camo": "Olive",
         "vehicles": [

@@ -1,6 +1,6 @@
 class CfgGroups {
-    class INDEP {
-        class CLASS(t3_indep) {
+    class EAST {
+        class CLASS(t3_opfor) {
             name = FACTION_NAME;
             @Groups(T3,Army_Combat);
             @Groups(T3,Army_Garrison);

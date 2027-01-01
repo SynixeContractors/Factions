@@ -1,8 +1,8 @@
 class CfgFactionClasses {
-    class CLASS(t3_indep) {
+    class CLASS(t3_opfor) {
         SCOPE_DLC;
         displayName = FACTION_NAME;
         priority = 1;
-        side = 2; // indep
+        side = 0; // opfor
     };
 };
