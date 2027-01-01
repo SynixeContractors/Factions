@@ -1,8 +1,8 @@
 @Primary({
     "weapons": {
-        "srifle_LRR_F": {
+        "JCA_srifle_AWM_black_F": {
             "magazinesVest": {
-                "7Rnd_408_Mag": 6,
+                "JCA_5Rnd_338LM_AWM_Tracer_Green_Mag": 6,
             },
         },
     },
@@ -10,7 +10,6 @@
         "optic_LRPS": 1,
     },
     "bipods": {
-        "bipod_01_F_snd": 0.95,
-        "": 0.05,
+        "JCA_bipod_AWM_01_black": 1,
     },
 });

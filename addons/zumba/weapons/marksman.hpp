@@ -1,9 +1,9 @@
 @Primary({
     "weapons": {
-        "arifle_SLR_V_camo_lxWS": {
+        "JCA_arifle_SCAR_H_black_F": {
             "probability": 1,
             "magazinesVest": {
-                "20Rnd_762x51_slr_lxWS": 6,
+                "JCA_20Rnd_762x51_SCAR_Green_Mag": 6,
             },
         },
     },
