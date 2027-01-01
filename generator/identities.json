@@ -162,4 +162,11 @@
         ],
         "genericNames": "Russian"
     },
+    "Zumba": {
+        "identityTypes": [
+            "Head_Euro",
+            "LanguageCHI_F"
+        ],
+        "genericNames": "Korean"
+    },
 }

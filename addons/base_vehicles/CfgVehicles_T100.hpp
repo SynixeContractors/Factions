@@ -75,6 +75,13 @@
               QPATHTOEF(vehicle_textures,data\t100\t100_addons_CDF_CO.paa),\
               CAMONET\
             };
+#define T100_SAND(CAMONET) \
+            textures[] = {\
+              QPATHTOEF(vehicle_textures,data\t100\t100_body_sand.paa),\
+              QPATHTOEF(vehicle_textures,data\t100\t100_turret_sand.paa),\
+              QPATHTOEF(vehicle_textures,data\t100\t100_addons_sand.paa),\
+              CAMONET\
+            };
 class O_MBT_02_cannon_F;
 class GCLASS(T100): O_MBT_02_cannon_F {
     displayName = "T-100";
@@ -353,6 +360,36 @@ class GCLASS(T100): O_MBT_02_cannon_F {
         class Cdf_woodland {
             displayName = "CDF (Woodland Net)";
             T100_CDF(NET_WOODLAND)
+            factions[] = {};
+        };
+        class Sand {
+            displayName = "SAND (Desert Net)";
+            T100_SAND(NET_DESERT)
+            factions[] = {};
+        };
+        class Sand_green {
+            displayName = "SAND (Green Net)";
+            T100_SAND(NET_GREEN)
+            factions[] = {};
+        };
+        class Sand_jungle {
+            displayName = "SAND (Jungle Net)";
+            T100_SAND(NET_JUNGLE)
+            factions[] = {};
+        };
+        class Sand_winter {
+            displayName = "SAND (Winter Net)";
+            T100_SAND(NET_WINTER)
+            factions[] = {};
+        };
+        class Sand_bicolor {
+            displayName = "SAND (Bicolor Woodland Net)";
+            T100_SAND(NET_BICOLOR)
+            factions[] = {};
+        };
+        class Sand_woodland {
+            displayName = "SAND (Woodland Net)";
+            T100_SAND(NET_WOODLAND)
             factions[] = {};
         };
     };
@@ -642,6 +679,36 @@ class GCLASS(T100_Railgun): O_MBT_02_railgun_F {
         class Cdf_woodland {
             displayName = "CDF (Woodland Net)";
             T100_CDF(NET_WOODLAND)
+            factions[] = {};
+        };
+        class Sand {
+            displayName = "SAND (Desert Net)";
+            T100_SAND(NET_DESERT)
+            factions[] = {};
+        };
+        class Sand_green {
+            displayName = "SAND (Green Net)";
+            T100_SAND(NET_GREEN)
+            factions[] = {};
+        };
+        class Sand_jungle {
+            displayName = "SAND (Jungle Net)";
+            T100_SAND(NET_JUNGLE)
+            factions[] = {};
+        };
+        class Sand_winter {
+            displayName = "SAND (Winter Net)";
+            T100_SAND(NET_WINTER)
+            factions[] = {};
+        };
+        class Sand_bicolor {
+            displayName = "SAND (Bicolor Woodland Net)";
+            T100_SAND(NET_BICOLOR)
+            factions[] = {};
+        };
+        class Sand_woodland {
+            displayName = "SAND (Woodland Net)";
+            T100_SAND(NET_WOODLAND)
             factions[] = {};
         };
     };
