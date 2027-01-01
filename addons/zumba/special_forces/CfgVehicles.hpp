@@ -44,7 +44,7 @@ class CfgVehicles {
         #include "..\weapons\pistol.hpp"
         @Primary({
             "weapons": {
-                "JCA_arifle_M4A4_GL_black_F": {
+                "JCA_arifle_SCAR_L_GL_black_F": {
                     "probability": 1,
                     "magazinesVest": {
                         "30Rnd_556x45_Stanag": 8,
@@ -63,7 +63,7 @@ class CfgVehicles {
                 "LMG_03_F": {
                     "probability": 1,
                     "magazinesVest": {
-                        "200Rnd_556x45_Box_Red_F": 6,
+                        "ACE_200Rnd_556x45_Box_tracer_green": 6,
                     },
                 },
             },
@@ -97,19 +97,7 @@ class CfgVehicles {
     class CLASS(Marksman): CLASS(RiflemanCarabine) {
         @Role(Marksman);
         #include "..\weapons\pistol.hpp"
-        @Primary({
-            "weapons": {
-                "JCA_arifle_SR10_VFG_black_F": {
-                    "probability": 1,
-                    "magazinesVest": {
-                        "JCA_20Rnd_762x51_PMAG": 6,
-                    },
-                },
-            },
-            "optics": {
-                "optic_DMS": 1,
-            },
-        });
+        #include "..\weapons\marksman.hpp"
     };
     class CLASS(Spotter): CLASS(Marksman) {
         @Role(Spotter);
