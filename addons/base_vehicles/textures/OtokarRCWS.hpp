@@ -35,7 +35,7 @@ class TextureSources {
         };
         factions[] = {};
     };
-    class Sand {
+    class Sand_winter {
         displayName = "Sand";
         textures[] = {
             "lxWS\vehicles_1_f_lxws\APC_Wheeled_02\data\APC_Wheeled_02_ext_01_nato_CO.paa",
