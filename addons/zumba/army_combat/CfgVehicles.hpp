@@ -1,7 +1,7 @@
 class CfgVehicles {
     @Vehicles({
         "faction": "t3_opfor",
-        "side": "INDEP",
+        "side": "OPFOR",
         "camo": "sand",
         "vehicles": [
             "M2_High",
@@ -14,7 +14,7 @@ class CfgVehicles {
 
     @Vehicles({
         "faction": "t3_opfor",
-        "side": "INDEP",
+        "side": "OPFOR",
         "camo": "sand_winter",
         "vehicles": [
             "T100",
@@ -27,7 +27,7 @@ class CfgVehicles {
 
     @Vehicles({
         "faction": "t3_opfor",
-        "side": "INDEP",
+        "side": "OPFOR",
         "camo": "sand",
         "vehicles": [
             "Ram",
