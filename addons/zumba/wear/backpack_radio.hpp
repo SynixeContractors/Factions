@@ -1,6 +1,6 @@
 @Backpacks({
     "variants": {
-        "B_RadioBag_01_green_F": 1,
+        "synixe_factions_zumba_kitbag": 1,
     },
     "packs": [
         "jtac",

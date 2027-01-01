@@ -23,5 +23,6 @@ class CLASS(uniform_rolled): B_CTRG_Soldier_3_F {
     };
 };
 class CLASS(kitbag): B_Kitbag_mcamo {
+    displayName = "Kitbag (Mud Digital)";
     hiddenSelectionsTextures[] = {QPATHTOF(data\kitbag.paa)};
 };
