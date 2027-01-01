@@ -2,7 +2,7 @@ class CfgVehicles {
     @Vehicles({
         "faction": "t3_opfor",
         "side": "OPFOR",
-        "camo": "sand",
+        "camo": "blufor",
         "vehicles": [
             "M2_High",
             "M2_Low",
@@ -30,6 +30,23 @@ class CfgVehicles {
         "side": "OPFOR",
         "camo": "sand",
         "vehicles": [
+            "LUT_AA",
+            "LUT_Ammo",
+            "LUT_Cargo",
+            "LUT_Flatbed",
+            "LUT_Fuel",
+            "LUT_MRL",
+            "LUT_Medical",
+            "LUT_Repair",
+            "LUT_Transport",
+            "LUT_TransportCovered",
+        ],
+    });
+    @Vehicles({
+        "faction": "t3_opfor",
+        "side": "OPFOR",
+        "camo": "NATO",
+        "vehicles": [
             "Ram",
             "Ram_Covered",
             "Ram_Comms",
@@ -41,16 +58,6 @@ class CfgVehicles {
             "Ram_M134",
             "Ram_MRL",
             "Ram_AT",
-            "LUT_AA",
-            "LUT_Ammo",
-            "LUT_Cargo",
-            "LUT_Flatbed",
-            "LUT_Fuel",
-            "LUT_MRL",
-            "LUT_Medical",
-            "LUT_Repair",
-            "LUT_Transport",
-            "LUT_TransportCovered",
         ],
     });
 
