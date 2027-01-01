@@ -7,9 +7,9 @@ class CfgVehicles {
         #include "..\wear\uniform.hpp"
         @Vests({
             "variants": {
-              "synixe_mgp_vest_jpc_assaulter_rgr": 0.8,
-              "synixe_mgp_vest_jpc_assaulter_rgr_belt": 0.1,
-              "synixe_mgp_vest_jpc_grenadier_rgr": 0.1,
+              "synixe_mgp_vest_mmac_assaulter_rgr": 0.8,
+              "synixe_mgp_vest_mmac_assaulter_rgr_belt": 0.1,
+              "synixe_mgp_vest_mmac_grenadier_rgr": 0.1,
             },
             "packs": [
                 "t2_standard",
