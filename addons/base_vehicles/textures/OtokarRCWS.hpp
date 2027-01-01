@@ -28,7 +28,7 @@ class TextureSources {
         textures[] = {
             "lxWS\vehicles_1_f_lxws\APC_Wheeled_02\data\APC_Wheeled_02_ext_01_nato_CO.paa",
             "lxWS\vehicles_1_f_lxws\APC_Wheeled_02\data\APC_Wheeled_02_ext_02_nato_CO.paa",
-            "\A3_Atlas\Data_F_Atlas\Vehicles\Turret_brown_CO.paa",
+            QPATHTOEF(vehicle_textures,data\common\Turret_rcws_sand.paa),
             NET_DESERT,
             "a3\Armor_F\Data\cage_sand_CO.paa",
             "lxWS\vehicles_1_f_lxws\APC_Wheeled_02\data\APC_Wheeled_02_adds_02_nato_CO.paa"

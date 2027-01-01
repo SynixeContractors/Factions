@@ -70,6 +70,14 @@
               QPATHTOEF(vehicle_textures,data\common\Turret_rcws_JSN_CO.paa),\
               CAMONET\
             };
+#define T100_SPG_SAND(CAMONET) \
+            textures[] = {\
+              QPATHTOEF(vehicle_textures,data\t100\t100_body_sand.paa),\
+              QPATHTOEF(vehicle_textures,data\t100\t100_spg_sand.paa),\
+              QPATHTOEF(vehicle_textures,data\t100\t100_addons_sand.paa),\
+              QPATHTOEF(vehicle_textures,data\common\Turret_rcws_sand.paa),\
+              CAMONET\
+            };
 class O_MBT_02_arty_F;
 class GCLASS(T100_SPG): O_MBT_02_arty_F {
     displayName = "T-100SU Sohor-S (SPG)";
@@ -282,6 +290,36 @@ class GCLASS(T100_SPG): O_MBT_02_arty_F {
         class Maze_woodland {
             displayName = "Maze (Woodland Net)";
             T100_SPG_MAZE(NET_WOODLAND)
+            factions[] = {};
+        };
+        class Sand {
+            displayName = "Sand (Desert Net)";
+            T100_SAND(NET_DESERT)
+            factions[] = {};
+        };
+        class Sand_green {
+            displayName = "Sand (Green Net)";
+            T100_SPG_SAND(NET_GREEN)
+            factions[] = {};
+        };
+        class Sand_jungle {
+            displayName = "Sand (Jungle Net)";
+            T100_SPG_SAND(NET_JUNGLE)
+            factions[] = {};
+        };
+        class Sand_winter {
+            displayName = "Sand (Winter Net)";
+            T100_SPG_SAND(NET_WINTER)
+            factions[] = {};
+        };
+        class Sand_bicolor {
+            displayName = "Sand (Bicolor Woodland Net)";
+            T100_SPG_SAND(NET_BICOLOR)
+            factions[] = {};
+        };
+        class Sand_woodland {
+            displayName = "Sand (Woodland Net)";
+            T100_SPG_SAND(NET_WOODLAND)
             factions[] = {};
         };
     };
