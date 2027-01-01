@@ -35,6 +35,18 @@ class TextureSources {
         };
         factions[] = {};
     };
+    class Sand {
+        displayName = "Sand";
+        textures[] = {
+            "lxWS\vehicles_1_f_lxws\APC_Wheeled_02\data\APC_Wheeled_02_ext_01_nato_CO.paa",
+            "lxWS\vehicles_1_f_lxws\APC_Wheeled_02\data\APC_Wheeled_02_ext_02_nato_CO.paa",
+            QPATHTOEF(vehicle_textures,data\common\Turret_rcws_sand.paa),
+            NET_WINTER,
+            "a3\Armor_F\Data\cage_sand_CO.paa",
+            "lxWS\vehicles_1_f_lxws\APC_Wheeled_02\data\APC_Wheeled_02_adds_02_nato_CO.paa"
+        };
+        factions[] = {};
+    };
     class UN_WHITE {
         displayName = "UNA";
         textures[] = {

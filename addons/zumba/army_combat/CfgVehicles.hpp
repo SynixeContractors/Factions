@@ -2,38 +2,33 @@ class CfgVehicles {
     @Vehicles({
         "faction": "t3_opfor",
         "side": "INDEP",
-        "camo": "Ru",
+        "camo": "sand",
         "vehicles": [
             "M2_High",
             "M2_Low",
-            "Karatel",
-            "Karatel_HMG",
-            "Karatel_GMG",
-            "Typhoon_Bench",
-            "Typhoon_Covered",
-            "Typhoon_Cargo",
-            "Typhoon_Fuel",
-            "Typhoon_Ammo",
-            "Typhoon_Device",
-            "Typhoon_Repair",
-            "Typhoon_Medical",
+            "Fennek",
+            "Fennek_HMG",
+            "Fennek_GMG",
         ],
     });
 
     @Vehicles({
         "faction": "t3_opfor",
         "side": "INDEP",
-        "camo": "Ru_ru",
+        "camo": "sand_winter",
         "vehicles": [
-            "T14",
-            "T14_RCWS",
+            "T100",
+            "T100_Railgun",
+            "Otokar",
+            "Otokar_HMG",
+            "Otokar_RCWS",
         ],
     });
 
     @Vehicles({
         "faction": "t3_opfor",
         "side": "INDEP",
-        "camo": "Guerilla_09",
+        "camo": "sand",
         "vehicles": [
             "Ram",
             "Ram_Covered",
@@ -46,23 +41,16 @@ class CfgVehicles {
             "Ram_M134",
             "Ram_MRL",
             "Ram_AT",
-        ],
-    });
-
-    @Vehicles({
-        "faction": "t3_opfor",
-        "side": "INDEP",
-        "camo": "Olive",
-        "vehicles": [
-            "Puma",
-            "PumaA",
-            "Cougar_Rescue",
-            "PumaM",
-            "PumaT",
-            "Cougar",
-            "Cougar_Armed",
-            "Cougar_Pylon",
-            {"class": "Mi35", "camo": "Green"},
+            "LUT_AA",
+            "LUT_Ammo",
+            "LUT_Cargo",
+            "LUT_Flatbed",
+            "LUT_Fuel",
+            "LUT_MRL",
+            "LUT_Medical",
+            "LUT_Repair",
+            "LUT_Transport",
+            "LUT_TransportCovered",
         ],
     });
 
