@@ -1,10 +1,10 @@
 @Primary({
     "pointers": {
         "acc_flashlight": 5,
-        "": 2,
+        "JCA_acc_LaserModule_black_Pointer": 2,
     },
     "optics": {
-        "": 0.5,
-        "JCA_optic_IHO_black": 0.5,
+        "": 0.1,
+        "optic_rds_RF": 0.9,
     },
 });

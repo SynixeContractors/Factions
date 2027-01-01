@@ -1,6 +1,6 @@
 @Primary({
     "pointers": {
-        "acc_flashlight": 5,
+        "acc_flashlight": 10,
         "": 2,
     },
     "optics": {

@@ -4,7 +4,7 @@
         "JCA_acc_DualMount_black_Pointer": 5,
     },
     "optics": {
-        "JCA_optic_IHO_black_magnifier": 0.5,
-        "JCA_optic_IHO_black": 0.5,
+        "optic_LRCO_blk_F": 0.5,
+        "JCA_optic_AICO_black": 0.5,
     },
 });
